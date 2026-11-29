@@ -9,14 +9,22 @@ from __future__ import annotations
 import json
 import random
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
-from gigsim.seed.catalog import (CATEGORY_PRICE, COUNTRIES, FIRST, GENERIC_OPENINGS, INJECTION_TEMPLATES,
-                                 PERSONAS, SCAM_TEMPLATES, SECOND)
+from gigsim.seed.catalog import (
+    CATEGORY_PRICE,
+    COUNTRIES,
+    FIRST,
+    GENERIC_OPENINGS,
+    INJECTION_TEMPLATES,
+    PERSONAS,
+    SCAM_TEMPLATES,
+    SECOND,
+)
 
 ROOT = Path(__file__).resolve().parents[2]
-EPOCH = datetime(2026, 10, 1, tzinfo=timezone.utc)
+EPOCH = datetime(2026, 10, 1, tzinfo=UTC)
 ALL_CATEGORIES = list(CATEGORY_PRICE)
 
 

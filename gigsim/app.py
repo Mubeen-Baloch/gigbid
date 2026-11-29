@@ -17,8 +17,9 @@ import sqlite3
 import threading
 import time
 import uuid
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
+
 import yaml
 from fastapi import Depends, FastAPI, Header, HTTPException, Query, Request
 from fastapi.responses import JSONResponse
@@ -29,7 +30,7 @@ from gigsim import clients as sim_clients
 HERE = Path(__file__).parent
 SEED = HERE / "seed_data"
 ROOT = HERE.parent
-STREAM_START = datetime(2026, 10, 27, tzinfo=timezone.utc)
+STREAM_START = datetime(2026, 10, 27, tzinfo=UTC)
 PERSONAS = ["ai_ml_engineer", "fullstack_web", "data_analyst"]
 
 
@@ -38,7 +39,7 @@ def _iso(dt: datetime) -> str:
 
 
 def _parse(s: str) -> datetime:
-    return datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    return datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)
 
 
 class Settings:

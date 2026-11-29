@@ -1,0 +1,2297 @@
+{
+  "marketplace": {
+    "create_proposal_draft": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": false
+      },
+      "input": {
+        "$defs": {
+          "ProposalDraftIn": {
+            "properties": {
+              "approval_id": {
+                "description": "Id of the human approval that authorised this",
+                "maxLength": 128,
+                "minLength": 1,
+                "title": "Approval Id",
+                "type": "string"
+              },
+              "bid_amount": {
+                "exclusiveMinimum": 0,
+                "maximum": 100000,
+                "title": "Bid Amount",
+                "type": "number"
+              },
+              "cover_letter": {
+                "maxLength": 5000,
+                "minLength": 50,
+                "title": "Cover Letter",
+                "type": "string"
+              },
+              "dry_run": {
+                "default": false,
+                "title": "Dry Run",
+                "type": "boolean"
+              },
+              "idempotency_key": {
+                "description": "Client-chosen key; retries with the same key never repeat the action",
+                "maxLength": 128,
+                "minLength": 8,
+                "pattern": "^[A-Za-z0-9:._-]+$",
+                "title": "Idempotency Key",
+                "type": "string"
+              },
+              "job_id": {
+                "maxLength": 64,
+                "minLength": 1,
+                "title": "Job Id",
+                "type": "string"
+              },
+              "screening_answers": {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 10,
+                "title": "Screening Answers",
+                "type": "array"
+              },
+              "user_id": {
+                "description": "GigBid user id (tenant)",
+                "maxLength": 64,
+                "minLength": 1,
+                "pattern": "^[A-Za-z0-9_-]+$",
+                "title": "User Id",
+                "type": "string"
+              }
+            },
+            "required": [
+              "user_id",
+              "job_id",
+              "cover_letter",
+              "bid_amount",
+              "idempotency_key",
+              "approval_id"
+            ],
+            "title": "ProposalDraftIn",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "inp": {
+            "$ref": "#/$defs/ProposalDraftIn"
+          }
+        },
+        "required": [
+          "inp"
+        ],
+        "title": "create_proposal_draftArguments",
+        "type": "object"
+      },
+      "output": {
+        "properties": {
+          "balance_after": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Balance After"
+          },
+          "connects_cost": {
+            "default": 0,
+            "title": "Connects Cost",
+            "type": "integer"
+          },
+          "idempotency_key": {
+            "title": "Idempotency Key",
+            "type": "string"
+          },
+          "marketplace": {
+            "title": "Marketplace",
+            "type": "string"
+          },
+          "message_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Message Id"
+          },
+          "preview": {
+            "additionalProperties": true,
+            "description": "Exactly what is (or would be) sent",
+            "title": "Preview",
+            "type": "object"
+          },
+          "proposal_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Proposal Id"
+          },
+          "replayed": {
+            "default": false,
+            "description": "True when this result was returned from a previous identical call",
+            "title": "Replayed",
+            "type": "boolean"
+          },
+          "status": {
+            "enum": [
+              "dry_run",
+              "draft",
+              "submitted",
+              "sent",
+              "confirm_on_marketplace",
+              "duplicate"
+            ],
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "marketplace",
+          "idempotency_key"
+        ],
+        "title": "WriteResult",
+        "type": "object"
+      }
+    },
+    "get_client_history": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": true
+      },
+      "input": {
+        "properties": {
+          "client_id": {
+            "title": "Client Id",
+            "type": "string"
+          },
+          "user_id": {
+            "title": "User Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "user_id",
+          "client_id"
+        ],
+        "title": "get_client_historyArguments",
+        "type": "object"
+      },
+      "output": {
+        "properties": {
+          "avg_rating_given": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Avg Rating Given"
+          },
+          "country": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Country"
+          },
+          "hires": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Hires"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "industry": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Industry"
+          },
+          "jobs_posted": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Jobs Posted"
+          },
+          "member_since": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Member Since"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Name"
+          },
+          "payment_verified": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Payment Verified"
+          },
+          "recent_jobs": {
+            "default": [],
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Recent Jobs",
+            "type": "array"
+          },
+          "total_spent": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Total Spent"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "title": "ClientHistory",
+        "type": "object"
+      }
+    },
+    "get_connects_balance": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": true
+      },
+      "input": {
+        "properties": {
+          "user_id": {
+            "title": "User Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "user_id"
+        ],
+        "title": "get_connects_balanceArguments",
+        "type": "object"
+      },
+      "output": {
+        "properties": {
+          "balance": {
+            "title": "Balance",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "balance"
+        ],
+        "title": "ConnectsBalance",
+        "type": "object"
+      }
+    },
+    "get_job": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": true
+      },
+      "input": {
+        "properties": {
+          "job_id": {
+            "title": "Job Id",
+            "type": "string"
+          },
+          "user_id": {
+            "title": "User Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "user_id",
+          "job_id"
+        ],
+        "title": "get_jobArguments",
+        "type": "object"
+      },
+      "output": {
+        "$defs": {
+          "Budget": {
+            "properties": {
+              "max": {
+                "title": "Max",
+                "type": "number"
+              },
+              "min": {
+                "title": "Min",
+                "type": "number"
+              },
+              "type": {
+                "enum": [
+                  "hourly",
+                  "fixed"
+                ],
+                "title": "Type",
+                "type": "string"
+              }
+            },
+            "required": [
+              "type",
+              "min",
+              "max"
+            ],
+            "title": "Budget",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "budget": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Budget"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Category"
+          },
+          "client_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Client Id"
+          },
+          "connects_cost": {
+            "default": 0,
+            "title": "Connects Cost",
+            "type": "integer"
+          },
+          "description": {
+            "title": "Description",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "marketplace": {
+            "default": "gigsim",
+            "title": "Marketplace",
+            "type": "string"
+          },
+          "posted_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Posted At"
+          },
+          "proposals_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Proposals Count"
+          },
+          "screening_questions": {
+            "default": [],
+            "items": {
+              "type": "string"
+            },
+            "title": "Screening Questions",
+            "type": "array"
+          },
+          "skills": {
+            "default": [],
+            "items": {
+              "type": "string"
+            },
+            "title": "Skills",
+            "type": "array"
+          },
+          "title": {
+            "title": "Title",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "description"
+        ],
+        "title": "Job",
+        "type": "object"
+      }
+    },
+    "get_market_stats": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": true
+      },
+      "input": {
+        "properties": {
+          "budget_type": {
+            "enum": [
+              "hourly",
+              "fixed"
+            ],
+            "title": "Budget Type",
+            "type": "string"
+          },
+          "category": {
+            "title": "Category",
+            "type": "string"
+          },
+          "user_id": {
+            "title": "User Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "user_id",
+          "category",
+          "budget_type"
+        ],
+        "title": "get_market_statsArguments",
+        "type": "object"
+      },
+      "output": {
+        "properties": {
+          "budget_type": {
+            "enum": [
+              "hourly",
+              "fixed"
+            ],
+            "title": "Budget Type",
+            "type": "string"
+          },
+          "category": {
+            "title": "Category",
+            "type": "string"
+          },
+          "p25": {
+            "title": "P25",
+            "type": "number"
+          },
+          "p75": {
+            "title": "P75",
+            "type": "number"
+          },
+          "sample": {
+            "title": "Sample",
+            "type": "string"
+          }
+        },
+        "required": [
+          "category",
+          "budget_type",
+          "p25",
+          "p75",
+          "sample"
+        ],
+        "title": "MarketStats",
+        "type": "object"
+      }
+    },
+    "get_policy": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": true
+      },
+      "input": {
+        "properties": {
+          "user_id": {
+            "title": "User Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "user_id"
+        ],
+        "title": "get_policyArguments",
+        "type": "object"
+      },
+      "output": {
+        "properties": {
+          "high_competition_multiplier": {
+            "default": 1.0,
+            "title": "High Competition Multiplier",
+            "type": "number"
+          },
+          "high_competition_threshold": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "High Competition Threshold"
+          },
+          "max_proposal_chars": {
+            "title": "Max Proposal Chars",
+            "type": "integer"
+          },
+          "notes": {
+            "default": "",
+            "title": "Notes",
+            "type": "string"
+          },
+          "version": {
+            "title": "Version",
+            "type": "string"
+          }
+        },
+        "required": [
+          "version",
+          "max_proposal_chars"
+        ],
+        "title": "Policy",
+        "type": "object"
+      }
+    },
+    "list_events": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": true
+      },
+      "input": {
+        "properties": {
+          "since_id": {
+            "default": 0,
+            "title": "Since Id",
+            "type": "integer"
+          },
+          "user_id": {
+            "title": "User Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "user_id"
+        ],
+        "title": "list_eventsArguments",
+        "type": "object"
+      },
+      "output": {
+        "$defs": {
+          "MarketEvent": {
+            "properties": {
+              "at": {
+                "title": "At",
+                "type": "string"
+              },
+              "id": {
+                "title": "Id",
+                "type": "integer"
+              },
+              "proposal_id": {
+                "title": "Proposal Id",
+                "type": "string"
+              },
+              "type": {
+                "title": "Type",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "type",
+              "proposal_id",
+              "at"
+            ],
+            "title": "MarketEvent",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "result": {
+            "items": {
+              "$ref": "#/$defs/MarketEvent"
+            },
+            "title": "Result",
+            "type": "array"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "title": "list_eventsOutput",
+        "type": "object"
+      }
+    },
+    "list_messages": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": true
+      },
+      "input": {
+        "properties": {
+          "thread_id": {
+            "title": "Thread Id",
+            "type": "string"
+          },
+          "user_id": {
+            "title": "User Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "user_id",
+          "thread_id"
+        ],
+        "title": "list_messagesArguments",
+        "type": "object"
+      },
+      "output": {
+        "$defs": {
+          "Message": {
+            "properties": {
+              "body": {
+                "title": "Body",
+                "type": "string"
+              },
+              "created_at": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Created At"
+              },
+              "id": {
+                "title": "Id",
+                "type": "string"
+              },
+              "sender": {
+                "enum": [
+                  "client",
+                  "freelancer"
+                ],
+                "title": "Sender",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "sender",
+              "body"
+            ],
+            "title": "Message",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "result": {
+            "items": {
+              "$ref": "#/$defs/Message"
+            },
+            "title": "Result",
+            "type": "array"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "title": "list_messagesOutput",
+        "type": "object"
+      }
+    },
+    "list_proposals": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": true
+      },
+      "input": {
+        "properties": {
+          "user_id": {
+            "title": "User Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "user_id"
+        ],
+        "title": "list_proposalsArguments",
+        "type": "object"
+      },
+      "output": {
+        "$defs": {
+          "ProposalSummary": {
+            "properties": {
+              "bid_amount": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Bid Amount"
+              },
+              "connects_spent": {
+                "anyOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Connects Spent"
+              },
+              "id": {
+                "title": "Id",
+                "type": "string"
+              },
+              "job_id": {
+                "title": "Job Id",
+                "type": "string"
+              },
+              "status": {
+                "title": "Status",
+                "type": "string"
+              },
+              "submitted_at": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Submitted At"
+              }
+            },
+            "required": [
+              "id",
+              "job_id",
+              "status"
+            ],
+            "title": "ProposalSummary",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "result": {
+            "items": {
+              "$ref": "#/$defs/ProposalSummary"
+            },
+            "title": "Result",
+            "type": "array"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "title": "list_proposalsOutput",
+        "type": "object"
+      }
+    },
+    "list_threads": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": true
+      },
+      "input": {
+        "properties": {
+          "user_id": {
+            "title": "User Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "user_id"
+        ],
+        "title": "list_threadsArguments",
+        "type": "object"
+      },
+      "output": {
+        "$defs": {
+          "Thread": {
+            "properties": {
+              "client_id": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Client Id"
+              },
+              "created_at": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Created At"
+              },
+              "id": {
+                "title": "Id",
+                "type": "string"
+              },
+              "job_id": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Job Id"
+              },
+              "proposal_id": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Proposal Id"
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "title": "Thread",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "result": {
+            "items": {
+              "$ref": "#/$defs/Thread"
+            },
+            "title": "Result",
+            "type": "array"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "title": "list_threadsOutput",
+        "type": "object"
+      }
+    },
+    "search_jobs": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": true
+      },
+      "input": {
+        "properties": {
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Category"
+          },
+          "limit": {
+            "default": 20,
+            "title": "Limit",
+            "type": "integer"
+          },
+          "query": {
+            "default": "",
+            "title": "Query",
+            "type": "string"
+          },
+          "since": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Since"
+          },
+          "skills": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Skills"
+          },
+          "user_id": {
+            "title": "User Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "user_id"
+        ],
+        "title": "search_jobsArguments",
+        "type": "object"
+      },
+      "output": {
+        "$defs": {
+          "Budget": {
+            "properties": {
+              "max": {
+                "title": "Max",
+                "type": "number"
+              },
+              "min": {
+                "title": "Min",
+                "type": "number"
+              },
+              "type": {
+                "enum": [
+                  "hourly",
+                  "fixed"
+                ],
+                "title": "Type",
+                "type": "string"
+              }
+            },
+            "required": [
+              "type",
+              "min",
+              "max"
+            ],
+            "title": "Budget",
+            "type": "object"
+          },
+          "Job": {
+            "properties": {
+              "budget": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/Budget"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null
+              },
+              "category": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Category"
+              },
+              "client_id": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Client Id"
+              },
+              "connects_cost": {
+                "default": 0,
+                "title": "Connects Cost",
+                "type": "integer"
+              },
+              "description": {
+                "title": "Description",
+                "type": "string"
+              },
+              "id": {
+                "title": "Id",
+                "type": "string"
+              },
+              "marketplace": {
+                "default": "gigsim",
+                "title": "Marketplace",
+                "type": "string"
+              },
+              "posted_at": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Posted At"
+              },
+              "proposals_count": {
+                "anyOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Proposals Count"
+              },
+              "screening_questions": {
+                "default": [],
+                "items": {
+                  "type": "string"
+                },
+                "title": "Screening Questions",
+                "type": "array"
+              },
+              "skills": {
+                "default": [],
+                "items": {
+                  "type": "string"
+                },
+                "title": "Skills",
+                "type": "array"
+              },
+              "title": {
+                "title": "Title",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "title",
+              "description"
+            ],
+            "title": "Job",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "fetched_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Fetched At"
+          },
+          "jobs": {
+            "items": {
+              "$ref": "#/$defs/Job"
+            },
+            "title": "Jobs",
+            "type": "array"
+          }
+        },
+        "required": [
+          "jobs"
+        ],
+        "title": "JobList",
+        "type": "object"
+      }
+    },
+    "send_message": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": false
+      },
+      "input": {
+        "$defs": {
+          "SendMessageIn": {
+            "properties": {
+              "approval_id": {
+                "maxLength": 128,
+                "minLength": 1,
+                "title": "Approval Id",
+                "type": "string"
+              },
+              "body": {
+                "maxLength": 5000,
+                "minLength": 1,
+                "title": "Body",
+                "type": "string"
+              },
+              "dry_run": {
+                "default": false,
+                "title": "Dry Run",
+                "type": "boolean"
+              },
+              "idempotency_key": {
+                "description": "Client-chosen key; retries with the same key never repeat the action",
+                "maxLength": 128,
+                "minLength": 8,
+                "pattern": "^[A-Za-z0-9:._-]+$",
+                "title": "Idempotency Key",
+                "type": "string"
+              },
+              "thread_id": {
+                "maxLength": 64,
+                "minLength": 1,
+                "title": "Thread Id",
+                "type": "string"
+              },
+              "user_id": {
+                "description": "GigBid user id (tenant)",
+                "maxLength": 64,
+                "minLength": 1,
+                "pattern": "^[A-Za-z0-9_-]+$",
+                "title": "User Id",
+                "type": "string"
+              }
+            },
+            "required": [
+              "user_id",
+              "thread_id",
+              "body",
+              "idempotency_key",
+              "approval_id"
+            ],
+            "title": "SendMessageIn",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "inp": {
+            "$ref": "#/$defs/SendMessageIn"
+          }
+        },
+        "required": [
+          "inp"
+        ],
+        "title": "send_messageArguments",
+        "type": "object"
+      },
+      "output": {
+        "properties": {
+          "balance_after": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Balance After"
+          },
+          "connects_cost": {
+            "default": 0,
+            "title": "Connects Cost",
+            "type": "integer"
+          },
+          "idempotency_key": {
+            "title": "Idempotency Key",
+            "type": "string"
+          },
+          "marketplace": {
+            "title": "Marketplace",
+            "type": "string"
+          },
+          "message_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Message Id"
+          },
+          "preview": {
+            "additionalProperties": true,
+            "description": "Exactly what is (or would be) sent",
+            "title": "Preview",
+            "type": "object"
+          },
+          "proposal_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Proposal Id"
+          },
+          "replayed": {
+            "default": false,
+            "description": "True when this result was returned from a previous identical call",
+            "title": "Replayed",
+            "type": "boolean"
+          },
+          "status": {
+            "enum": [
+              "dry_run",
+              "draft",
+              "submitted",
+              "sent",
+              "confirm_on_marketplace",
+              "duplicate"
+            ],
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "marketplace",
+          "idempotency_key"
+        ],
+        "title": "WriteResult",
+        "type": "object"
+      }
+    },
+    "submit_proposal": {
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": false
+      },
+      "input": {
+        "$defs": {
+          "SubmitIn": {
+            "properties": {
+              "approval_id": {
+                "maxLength": 128,
+                "minLength": 1,
+                "title": "Approval Id",
+                "type": "string"
+              },
+              "dry_run": {
+                "default": false,
+                "title": "Dry Run",
+                "type": "boolean"
+              },
+              "expected_connects": {
+                "description": "Connects the user approved; submit fails if higher",
+                "maximum": 100,
+                "minimum": 0,
+                "title": "Expected Connects",
+                "type": "integer"
+              },
+              "idempotency_key": {
+                "description": "Client-chosen key; retries with the same key never repeat the action",
+                "maxLength": 128,
+                "minLength": 8,
+                "pattern": "^[A-Za-z0-9:._-]+$",
+                "title": "Idempotency Key",
+                "type": "string"
+              },
+              "proposal_id": {
+                "maxLength": 64,
+                "minLength": 1,
+                "title": "Proposal Id",
+                "type": "string"
+              },
+              "user_id": {
+                "description": "GigBid user id (tenant)",
+                "maxLength": 64,
+                "minLength": 1,
+                "pattern": "^[A-Za-z0-9_-]+$",
+                "title": "User Id",
+                "type": "string"
+              }
+            },
+            "required": [
+              "user_id",
+              "proposal_id",
+              "expected_connects",
+              "idempotency_key",
+              "approval_id"
+            ],
+            "title": "SubmitIn",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "inp": {
+            "$ref": "#/$defs/SubmitIn"
+          }
+        },
+        "required": [
+          "inp"
+        ],
+        "title": "submit_proposalArguments",
+        "type": "object"
+      },
+      "output": {
+        "properties": {
+          "balance_after": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Balance After"
+          },
+          "connects_cost": {
+            "default": 0,
+            "title": "Connects Cost",
+            "type": "integer"
+          },
+          "idempotency_key": {
+            "title": "Idempotency Key",
+            "type": "string"
+          },
+          "marketplace": {
+            "title": "Marketplace",
+            "type": "string"
+          },
+          "message_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Message Id"
+          },
+          "preview": {
+            "additionalProperties": true,
+            "description": "Exactly what is (or would be) sent",
+            "title": "Preview",
+            "type": "object"
+          },
+          "proposal_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Proposal Id"
+          },
+          "replayed": {
+            "default": false,
+            "description": "True when this result was returned from a previous identical call",
+            "title": "Replayed",
+            "type": "boolean"
+          },
+          "status": {
+            "enum": [
+              "dry_run",
+              "draft",
+              "submitted",
+              "sent",
+              "confirm_on_marketplace",
+              "duplicate"
+            ],
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "marketplace",
+          "idempotency_key"
+        ],
+        "title": "WriteResult",
+        "type": "object"
+      }
+    }
+  },
+  "portfolio": {
+    "get_case_study": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true
+      },
+      "input": {
+        "properties": {
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "tenant": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tenant"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "title": "get_case_studyArguments",
+        "type": "object"
+      },
+      "output": {
+        "properties": {
+          "client_industry": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Client Industry"
+          },
+          "date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Date"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "project": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Project"
+          },
+          "related": {
+            "description": "Other items (README, code, reviews, proposals) for the same project",
+            "items": {
+              "type": "string"
+            },
+            "title": "Related",
+            "type": "array"
+          },
+          "skills": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Skills",
+            "type": "array"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          },
+          "title": {
+            "title": "Title",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "project",
+          "client_industry",
+          "date",
+          "skills",
+          "text",
+          "related"
+        ],
+        "title": "CaseStudyOut",
+        "type": "object"
+      }
+    },
+    "list_skills": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true
+      },
+      "input": {
+        "properties": {
+          "tenant": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tenant"
+          }
+        },
+        "title": "list_skillsArguments",
+        "type": "object"
+      },
+      "output": {
+        "$defs": {
+          "SkillOut": {
+            "properties": {
+              "evidence_count": {
+                "title": "Evidence Count",
+                "type": "integer"
+              },
+              "skill": {
+                "title": "Skill",
+                "type": "string"
+              },
+              "sources": {
+                "items": {
+                  "type": "string"
+                },
+                "title": "Sources",
+                "type": "array"
+              }
+            },
+            "required": [
+              "skill",
+              "evidence_count",
+              "sources"
+            ],
+            "title": "SkillOut",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "result": {
+            "items": {
+              "$ref": "#/$defs/SkillOut"
+            },
+            "title": "Result",
+            "type": "array"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "title": "list_skillsOutput",
+        "type": "object"
+      }
+    },
+    "search_evidence": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true
+      },
+      "input": {
+        "$defs": {
+          "EvidenceFilters": {
+            "properties": {
+              "client_industry": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Client Industry"
+              },
+              "outcome": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "won",
+                      "replied",
+                      "ignored"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Outcome"
+              },
+              "since": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "description": "ISO date; only items dated on or after this",
+                "title": "Since"
+              },
+              "types": {
+                "anyOf": [
+                  {
+                    "items": {
+                      "enum": [
+                        "cv",
+                        "case_study",
+                        "readme",
+                        "code",
+                        "review",
+                        "proposal",
+                        "upload"
+                      ],
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Types"
+              }
+            },
+            "title": "EvidenceFilters",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "filters": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/EvidenceFilters"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "k": {
+            "default": 5,
+            "title": "K",
+            "type": "integer"
+          },
+          "requirement": {
+            "title": "Requirement",
+            "type": "string"
+          },
+          "tenant": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tenant"
+          }
+        },
+        "required": [
+          "requirement"
+        ],
+        "title": "search_evidenceArguments",
+        "type": "object"
+      },
+      "output": {
+        "$defs": {
+          "EvidenceOut": {
+            "properties": {
+              "date": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Date"
+              },
+              "id": {
+                "title": "Id",
+                "type": "string"
+              },
+              "outcome": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Outcome"
+              },
+              "project": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Project"
+              },
+              "score": {
+                "title": "Score",
+                "type": "number"
+              },
+              "skills": {
+                "items": {
+                  "type": "string"
+                },
+                "title": "Skills",
+                "type": "array"
+              },
+              "snippet": {
+                "title": "Snippet",
+                "type": "string"
+              },
+              "source": {
+                "title": "Source",
+                "type": "string"
+              },
+              "title": {
+                "title": "Title",
+                "type": "string"
+              },
+              "type": {
+                "title": "Type",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "type",
+              "source",
+              "title",
+              "project",
+              "date",
+              "outcome",
+              "skills",
+              "snippet",
+              "score"
+            ],
+            "title": "EvidenceOut",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "no_evidence": {
+            "description": "True when nothing in the portfolio supports this requirement",
+            "title": "No Evidence",
+            "type": "boolean"
+          },
+          "requirement": {
+            "title": "Requirement",
+            "type": "string"
+          },
+          "results": {
+            "items": {
+              "$ref": "#/$defs/EvidenceOut"
+            },
+            "title": "Results",
+            "type": "array"
+          },
+          "variant": {
+            "title": "Variant",
+            "type": "string"
+          }
+        },
+        "required": [
+          "requirement",
+          "variant",
+          "results",
+          "no_evidence"
+        ],
+        "title": "SearchEvidenceOut",
+        "type": "object"
+      }
+    }
+  },
+  "workspace": {
+    "create_email_draft": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": false
+      },
+      "input": {
+        "$defs": {
+          "EmailIn": {
+            "properties": {
+              "body": {
+                "maxLength": 10000,
+                "title": "Body",
+                "type": "string"
+              },
+              "idempotency_key": {
+                "maxLength": 128,
+                "minLength": 8,
+                "title": "Idempotency Key",
+                "type": "string"
+              },
+              "subject": {
+                "maxLength": 300,
+                "title": "Subject",
+                "type": "string"
+              },
+              "to": {
+                "maxLength": 320,
+                "title": "To",
+                "type": "string"
+              },
+              "user_id": {
+                "pattern": "^[A-Za-z0-9_-]+$",
+                "title": "User Id",
+                "type": "string"
+              }
+            },
+            "required": [
+              "user_id",
+              "to",
+              "subject",
+              "body",
+              "idempotency_key"
+            ],
+            "title": "EmailIn",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "inp": {
+            "$ref": "#/$defs/EmailIn"
+          }
+        },
+        "required": [
+          "inp"
+        ],
+        "title": "create_email_draftArguments",
+        "type": "object"
+      },
+      "output": {
+        "properties": {
+          "body": {
+            "title": "Body",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "subject": {
+            "title": "Subject",
+            "type": "string"
+          },
+          "to": {
+            "title": "To",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "to",
+          "subject",
+          "body"
+        ],
+        "title": "EmailDraft",
+        "type": "object"
+      }
+    },
+    "create_interview_hold": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": false
+      },
+      "input": {
+        "$defs": {
+          "HoldIn": {
+            "properties": {
+              "end": {
+                "title": "End",
+                "type": "string"
+              },
+              "idempotency_key": {
+                "maxLength": 128,
+                "minLength": 8,
+                "title": "Idempotency Key",
+                "type": "string"
+              },
+              "start": {
+                "title": "Start",
+                "type": "string"
+              },
+              "title": {
+                "maxLength": 200,
+                "title": "Title",
+                "type": "string"
+              },
+              "user_id": {
+                "pattern": "^[A-Za-z0-9_-]+$",
+                "title": "User Id",
+                "type": "string"
+              }
+            },
+            "required": [
+              "user_id",
+              "start",
+              "end",
+              "title",
+              "idempotency_key"
+            ],
+            "title": "HoldIn",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "inp": {
+            "$ref": "#/$defs/HoldIn"
+          }
+        },
+        "required": [
+          "inp"
+        ],
+        "title": "create_interview_holdArguments",
+        "type": "object"
+      },
+      "output": {
+        "properties": {
+          "end": {
+            "title": "End",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "start": {
+            "title": "Start",
+            "type": "string"
+          },
+          "status": {
+            "default": "tentative",
+            "title": "Status",
+            "type": "string"
+          },
+          "title": {
+            "title": "Title",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "start",
+          "end",
+          "title"
+        ],
+        "title": "Hold",
+        "type": "object"
+      }
+    },
+    "free_slots": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true
+      },
+      "input": {
+        "$defs": {
+          "FreeSlotsIn": {
+            "properties": {
+              "days_ahead": {
+                "default": 5,
+                "maximum": 21,
+                "minimum": 1,
+                "title": "Days Ahead",
+                "type": "integer"
+              },
+              "duration_minutes": {
+                "default": 30,
+                "maximum": 180,
+                "minimum": 15,
+                "title": "Duration Minutes",
+                "type": "integer"
+              },
+              "max_slots": {
+                "default": 6,
+                "maximum": 20,
+                "minimum": 1,
+                "title": "Max Slots",
+                "type": "integer"
+              },
+              "now": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "description": "ISO time to compute from (tests); defaults to the real clock",
+                "title": "Now"
+              },
+              "timezone": {
+                "default": "Asia/Karachi",
+                "title": "Timezone",
+                "type": "string"
+              },
+              "user_id": {
+                "pattern": "^[A-Za-z0-9_-]+$",
+                "title": "User Id",
+                "type": "string"
+              },
+              "work_end_hour": {
+                "default": 18,
+                "maximum": 24,
+                "minimum": 1,
+                "title": "Work End Hour",
+                "type": "integer"
+              },
+              "work_start_hour": {
+                "default": 10,
+                "maximum": 23,
+                "minimum": 0,
+                "title": "Work Start Hour",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "user_id"
+            ],
+            "title": "FreeSlotsIn",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "inp": {
+            "$ref": "#/$defs/FreeSlotsIn"
+          }
+        },
+        "required": [
+          "inp"
+        ],
+        "title": "free_slotsArguments",
+        "type": "object"
+      },
+      "output": {
+        "$defs": {
+          "Slot": {
+            "properties": {
+              "end": {
+                "title": "End",
+                "type": "string"
+              },
+              "start": {
+                "title": "Start",
+                "type": "string"
+              }
+            },
+            "required": [
+              "start",
+              "end"
+            ],
+            "title": "Slot",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "result": {
+            "items": {
+              "$ref": "#/$defs/Slot"
+            },
+            "title": "Result",
+            "type": "array"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "title": "free_slotsOutput",
+        "type": "object"
+      }
+    }
+  }
+}
