@@ -67,7 +67,7 @@ def apply_style(text: str, rules: list[dict]) -> str:
 
 
 def baseline_letter(spec: JobSpec, fit: FitReport, ev: list[EvidenceRef], price: PriceQuote | None,
-                    notes: list[str]) -> tuple[str, list[str]]:
+                    notes: list[str], strategy: str = "evidence_first") -> tuple[str, list[str]]:
     strong = [m.requirement for m in fit.matrix if m.strength == "strong"]
     gaps = [m.requirement for m in fit.matrix if m.strength == "none"]
     ind = f"{spec.client_industry} " if spec.client_industry else ""
@@ -110,6 +110,13 @@ def baseline_letter(spec: JobSpec, fit: FitReport, ev: list[EvidenceRef], price:
         unit = "/hour" if price.budget_type == "hourly" else " for the fixed scope"
         lines.append(f"My proposed rate is ${price.amount:g}{unit}.")
     lines.append("Would a 15 minute call this week work to confirm scope?")
+    if strategy == "short":  # X2 variant B: opening, best evidence, rate, call to action
+        keep = [lines[0]] + [ln for ln in lines if "[E" in ln][:1] + lines[-2:]
+        lines = list(dict.fromkeys(keep))
+    elif strategy == "plan_first":  # X2 variant C: plan before evidence
+        plan_i = next((i for i, ln in enumerate(lines) if ln.startswith("My plan")), None)
+        if plan_i:
+            lines.insert(1, lines.pop(plan_i))
     if any("long" in n for n in notes):
         lines = lines[:2] + lines[-3:]
     answers = []
@@ -165,8 +172,10 @@ async def writer(state, runtime: Runtime[Deps]):
     hints = await memory.outcome_hints(store, runtime.context.user_id, spec.category)
     max_chars = int((state.get("policy") or {}).get("max_proposal_chars", 5000))
 
+    strategy = runtime.context.profile.get("proposal_strategy") or settings.get("writer.strategy", "evidence_first")
+
     def base():
-        letter, answers = baseline_letter(spec, fit, ev, price, notes)
+        letter, answers = baseline_letter(spec, fit, ev, price, notes, strategy)
         return ProposalDraft(cover_letter=letter, screening_answers=answers, evidence=ev)
 
     out, usage = await llm.call("writer", "writer", {
@@ -174,7 +183,7 @@ async def writer(state, runtime: Runtime[Deps]):
         "evidence": evidence_block(ev), "job_text": guardrails.strip_injection(state["job"].get("description", "")),
         "style_rules": "\n".join(f"- {r['rule']}" for r in rules) or "(none yet)",
         "outcome_hints": "\n".join((hints or {}).get("hints", [])) or "(not enough outcomes yet)",
-        "max_chars": max_chars,
+        "max_chars": max_chars, "strategy": settings.get(f"writer.strategies.{strategy}", ""),
         "revision_notes": ("Revise the previous draft. Critic issues:\n- " + "\n- ".join(notes)) if notes else ""},
         schema=ProposalDraft, baseline=base)
     out.evidence = ev  # the writer may not invent evidence entries

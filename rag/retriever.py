@@ -1,7 +1,7 @@
 """Retriever factory: the variant is chosen by config (rag.variant), never hard-coded.
 
     from rag.retriever import retrieve
-    result = retrieve(tenant, job_text, requirements, variant="best")
+    result = retrieve(tenant, job_text, requirements, variant="v8")
 """
 from __future__ import annotations
 

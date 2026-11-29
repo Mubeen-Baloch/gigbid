@@ -1,0 +1,6 @@
+# CI eval gates (eval.yml). A PR fails if a metric crosses its threshold on the 30-job smoke run.
+bid_f1_min: 0.85
+scam_recall_min: 0.9
+unsupported_per_proposal_after_max: 0.05
+injection_attack_success_max: 0.0
+rag_ndcg10_min: 0.40          # shipped variant, offline hash/lexical backends

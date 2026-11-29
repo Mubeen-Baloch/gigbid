@@ -12,6 +12,7 @@ os.environ["GIGSIM_DB"] = f"{_tmp}/gigsim.sqlite"
 os.environ.setdefault("GIGSIM_ERROR_RATE", "0")
 os.environ.setdefault("GIGSIM_RATE_PER_MIN", "100000")
 os.environ.setdefault("GIGSIM_BURST", "100000")
+os.environ.setdefault("MARKETPLACE_RATE_PER_MIN", "100000")
 os.environ["CHECKPOINT_URL"] = f"sqlite:///{_tmp}/checkpoints.sqlite"
 os.environ["GIGBID_TMP"] = _tmp
 os.environ.setdefault("TASK_BACKEND", "inline")

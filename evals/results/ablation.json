@@ -1,0 +1,86 @@
+{
+  "base": "v8",
+  "rows": [
+    {
+      "variant": "v8",
+      "components": [
+        "decompose",
+        "hybrid",
+        "rerank",
+        "corrective"
+      ],
+      "recall@5": 0.2924,
+      "mrr": 0.7918,
+      "ndcg@10": 0.4586,
+      "by_persona": {
+        "ai_ml_engineer": 0.4634,
+        "fullstack_web": 0.4891,
+        "data_analyst": 0.4234
+      }
+    },
+    {
+      "variant": "-decompose",
+      "components": [
+        "hybrid",
+        "rerank",
+        "corrective"
+      ],
+      "recall@5": 0.065,
+      "mrr": 0.184,
+      "ndcg@10": 0.102,
+      "by_persona": {
+        "ai_ml_engineer": 0.074,
+        "fullstack_web": 0.1014,
+        "data_analyst": 0.1306
+      }
+    },
+    {
+      "variant": "-hybrid",
+      "components": [
+        "decompose",
+        "rerank",
+        "corrective"
+      ],
+      "recall@5": 0.2394,
+      "mrr": 0.7141,
+      "ndcg@10": 0.3843,
+      "by_persona": {
+        "ai_ml_engineer": 0.3173,
+        "fullstack_web": 0.4621,
+        "data_analyst": 0.3736
+      }
+    },
+    {
+      "variant": "-rerank",
+      "components": [
+        "decompose",
+        "hybrid",
+        "corrective"
+      ],
+      "recall@5": 0.2818,
+      "mrr": 0.7746,
+      "ndcg@10": 0.4332,
+      "by_persona": {
+        "ai_ml_engineer": 0.4146,
+        "fullstack_web": 0.4925,
+        "data_analyst": 0.3926
+      }
+    },
+    {
+      "variant": "-corrective",
+      "components": [
+        "decompose",
+        "hybrid",
+        "rerank"
+      ],
+      "recall@5": 0.2866,
+      "mrr": 0.7732,
+      "ndcg@10": 0.4476,
+      "by_persona": {
+        "ai_ml_engineer": 0.4399,
+        "fullstack_web": 0.4796,
+        "data_analyst": 0.4234
+      }
+    }
+  ]
+}

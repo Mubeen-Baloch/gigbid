@@ -27,7 +27,7 @@ DRAFT = ToolAnnotations(readOnlyHint=False, destructiveHint=False, idempotentHin
 SPEND = ToolAnnotations(readOnlyHint=False, destructiveHint=True, idempotentHint=True, openWorldHint=True)
 
 _backend: MarketplaceBackend | None = None
-limiter = ledger.UserRateLimiter(settings.get("marketplace.rate_limit_per_min", 60))
+limiter = ledger.UserRateLimiter(int(settings.get("marketplace.rate_limit_per_min", 60)))
 
 
 def backend() -> MarketplaceBackend:

@@ -82,11 +82,18 @@ rag:
     v6: [contextual, hybrid]
     v7: [hyde, hybrid]
     v8: [decompose, hybrid, rerank, corrective]
-    best: [decompose, hybrid, rerank, outcome_boost]
+    hypothesis: [decompose, hybrid, rerank, outcome_boost]   # pre-registered H1 (see docs/adr/0003)
   k: 8
   rrf_k: 60
   outcome_boost: {won: 0.15, replied: 0.07, ignored: -0.05}
   corrective: {min_score: 0.25, max_requery: 1}
+
+writer:
+  strategy: evidence_first            # A/B-tested in evals/runners/ab_test.py (extension X2)
+  strategies:
+    evidence_first: "Open with the client's problem, then two cited past projects, then the plan."
+    short: "At most 90 words: the client's problem, your single best cited project, the rate, a call to action."
+    plan_first: "Open with the client's problem, then the delivery plan, then cited past projects."
 
 verification:
   supported_threshold: 0.55
@@ -142,7 +149,7 @@ marketplace:
   mode: "${MARKETPLACE_MODE:-gigsim}"   # gigsim | upwork
   gigsim_url: "${GIGSIM_URL:-http://localhost:8100}"
   upwork_mcp_url: "https://mcp.upwork.com/mcp"
-  rate_limit_per_min: 60              # stays under GigSim's 120/min
+  rate_limit_per_min: "${MARKETPLACE_RATE_PER_MIN:-60}"   # stays under GigSim 120/min; evals raise it
   # Mapping from our port's operations to Upwork MCP tool names (live mode).
   upwork_tools:
     search_jobs: find_jobs

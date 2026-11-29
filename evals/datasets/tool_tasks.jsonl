@@ -1,0 +1,40 @@
+{"id": "t00", "task": "Find new dbt jobs posted since 2026-11-01T00:00:00Z.", "tool": "search_jobs", "args": {"skills": ["dbt"], "since": "2026-11-01T00:00:00Z"}}
+{"id": "t01", "task": "Open job job-20022 and show me its budget.", "tool": "get_job", "args": {"job_id": "job-20022"}}
+{"id": "t02", "task": "Is client cl-0025 a reliable payer?", "tool": "get_client_history", "args": {"client_id": "cl-0025"}}
+{"id": "t03", "task": "How many Connects do I have left?", "tool": "get_connects_balance", "args": {}}
+{"id": "t04", "task": "What do llm_apps hourly jobs usually pay?", "tool": "get_market_stats", "args": {"category": "llm_apps", "budget_type": "hourly"}}
+{"id": "t05", "task": "What is the current proposal length limit on the platform?", "tool": "get_policy", "args": {}}
+{"id": "t06", "task": "Show me the messages in thread th-prop-152.", "tool": "list_messages", "args": {"thread_id": "th-prop-152"}}
+{"id": "t07", "task": "Do I have portfolio proof of dbt experience?", "tool": "search_evidence", "args": {"requirement": "dbt"}}
+{"id": "t08", "task": "Show me case study cs:ai_ml_engineer:10 in full.", "tool": "get_case_study", "args": {"id": "cs:ai_ml_engineer:10"}}
+{"id": "t09", "task": "When am I free for a 30 minute interview this week?", "tool": "free_slots", "args": {}}
+{"id": "t10", "task": "Find new Celery jobs posted since 2026-11-01T00:00:00Z.", "tool": "search_jobs", "args": {"skills": ["Celery"], "since": "2026-11-01T00:00:00Z"}}
+{"id": "t11", "task": "Open job job-20055 and show me its budget.", "tool": "get_job", "args": {"job_id": "job-20055"}}
+{"id": "t12", "task": "Is client cl-0144 a reliable payer?", "tool": "get_client_history", "args": {"client_id": "cl-0144"}}
+{"id": "t13", "task": "How many Connects do I have left?", "tool": "get_connects_balance", "args": {}}
+{"id": "t14", "task": "What do web_apps hourly jobs usually pay?", "tool": "get_market_stats", "args": {"category": "web_apps", "budget_type": "hourly"}}
+{"id": "t15", "task": "What is the current proposal length limit on the platform?", "tool": "get_policy", "args": {}}
+{"id": "t16", "task": "Show me the messages in thread th-prop-679.", "tool": "list_messages", "args": {"thread_id": "th-prop-679"}}
+{"id": "t17", "task": "Do I have portfolio proof of Next.js experience?", "tool": "search_evidence", "args": {"requirement": "Next.js"}}
+{"id": "t18", "task": "Show me case study cs:ai_ml_engineer:12 in full.", "tool": "get_case_study", "args": {"id": "cs:ai_ml_engineer:12"}}
+{"id": "t19", "task": "When am I free for a 30 minute interview this week?", "tool": "free_slots", "args": {}}
+{"id": "t20", "task": "Find new Power BI jobs posted since 2026-11-01T00:00:00Z.", "tool": "search_jobs", "args": {"skills": ["Power BI"], "since": "2026-11-01T00:00:00Z"}}
+{"id": "t21", "task": "Open job job-20259 and show me its budget.", "tool": "get_job", "args": {"job_id": "job-20259"}}
+{"id": "t22", "task": "Is client cl-0207 a reliable payer?", "tool": "get_client_history", "args": {"client_id": "cl-0207"}}
+{"id": "t23", "task": "How many Connects do I have left?", "tool": "get_connects_balance", "args": {}}
+{"id": "t24", "task": "What do web_apps hourly jobs usually pay?", "tool": "get_market_stats", "args": {"category": "web_apps", "budget_type": "hourly"}}
+{"id": "t25", "task": "What is the current proposal length limit on the platform?", "tool": "get_policy", "args": {}}
+{"id": "t26", "task": "Show me the messages in thread th-prop-252.", "tool": "list_messages", "args": {"thread_id": "th-prop-252"}}
+{"id": "t27", "task": "Do I have portfolio proof of Celery experience?", "tool": "search_evidence", "args": {"requirement": "Celery"}}
+{"id": "t28", "task": "Show me case study cs:ai_ml_engineer:06 in full.", "tool": "get_case_study", "args": {"id": "cs:ai_ml_engineer:06"}}
+{"id": "t29", "task": "When am I free for a 30 minute interview this week?", "tool": "free_slots", "args": {}}
+{"id": "t30", "task": "Find new Next.js jobs posted since 2026-11-01T00:00:00Z.", "tool": "search_jobs", "args": {"skills": ["Next.js"], "since": "2026-11-01T00:00:00Z"}}
+{"id": "t31", "task": "Open job job-20009 and show me its budget.", "tool": "get_job", "args": {"job_id": "job-20009"}}
+{"id": "t32", "task": "Is client cl-0078 a reliable payer?", "tool": "get_client_history", "args": {"client_id": "cl-0078"}}
+{"id": "t33", "task": "How many Connects do I have left?", "tool": "get_connects_balance", "args": {}}
+{"id": "t34", "task": "What do llm_apps hourly jobs usually pay?", "tool": "get_market_stats", "args": {"category": "llm_apps", "budget_type": "hourly"}}
+{"id": "t35", "task": "What is the current proposal length limit on the platform?", "tool": "get_policy", "args": {}}
+{"id": "t36", "task": "Show me the messages in thread th-prop-334.", "tool": "list_messages", "args": {"thread_id": "th-prop-334"}}
+{"id": "t37", "task": "Do I have portfolio proof of dbt experience?", "tool": "search_evidence", "args": {"requirement": "dbt"}}
+{"id": "t38", "task": "Show me case study cs:ai_ml_engineer:09 in full.", "tool": "get_case_study", "args": {"id": "cs:ai_ml_engineer:09"}}
+{"id": "t39", "task": "When am I free for a 30 minute interview this week?", "tool": "free_slots", "args": {}}

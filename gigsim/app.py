@@ -9,6 +9,7 @@ Auth: `Authorization: Bearer sim-<persona>` (seeded freelancers) or `GIGSIM_ADMI
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import os
@@ -316,14 +317,16 @@ def submit(proposal_id: str, who: str = Depends(auth), idempotency_key: str | No
             raise HTTPException(402, "insufficient connects")
         w.db.execute("UPDATE connects SET balance=balance-? WHERE freelancer=?", (cost, who))
         now = w.now()
-        decision = sim_clients.decide(proposal_id, job, w.clients[job["client_id"]], letter, amount)
+        # seeded on job + exact text (not the random proposal id): identical proposals get identical outcomes
+        seed = f"{job_id}:{hashlib.sha256(letter.encode()).hexdigest()[:16]}:{amount}"
+        decision = sim_clients.decide(seed, job, w.clients[job["client_id"]], letter, amount)
         w.db.execute("UPDATE proposals SET status='submitted', connects_spent=?, submitted_at=?, decision=? WHERE id=?",
                      (cost, _iso(now), json.dumps(decision), proposal_id))
         steps = []
         if decision["viewed"]:
             steps.append(("viewed", 2))
         if decision["replied"]:
-            intent, text = sim_clients.reply_text(proposal_id, job, decision, amount)
+            intent, text = sim_clients.reply_text(seed, job, decision, amount)
             steps.append(("replied", 6, {"client_id": job["client_id"], "job_id": job_id, "text": text, "intent": intent}))
         else:
             steps.append(("lost", 30))
