@@ -34,9 +34,9 @@ CLAIM_CUES = re.compile(
     r"experience|clients?|projects?|used|wrote|launched|integrated|handled|managed)\b|"
     r"\b(it|this|that|the (?:system|project|model|app|dashboard|pipeline))\b.*\b(cut|reduced|increased|improved|saved|"
     r"handled|served|processed)\b|\b\d+\s?(?:%|percent\b|years?\b|clients?\b|projects?\b|users\b|x\b)|\bfor (?:a|an|the)?\s?[A-Z][a-z]+ [A-Z][a-z]+")
-NON_CLAIM = re.compile(r"(?i)^(i would|i will|i'd|i can|i could|happy to|let's|would you|could you|"
-                       r"do you|are you|is there|looking forward|thanks|thank you|best|regards|my plan|"
-                       r"here is how|i propose|i suggest|next step)")
+NON_CLAIM = re.compile(r"(?i)^(you|your|happy to|let's|would you|could you|do you|are you|is there|looking forward|"
+                       r"thanks|thank you|best|regards|my plan|my proposed|here is how|i propose|i suggest|next step)\b")
+FORWARD = re.compile(r"(?i)\b(i would|i will|i'll|i'd|i can|i could|i plan|i propose|i suggest|we would|we will)\b")
 NUM = re.compile(r"\d[\d,.]*\s?%?")
 GENERIC_WORDS = set("project projects work worked system systems client clients team product similar experience "
                     "built shipped delivered designed developed using used years year also very strong good great "
@@ -73,7 +73,7 @@ def split_sentences(text: str) -> list[str]:
 
 def is_claim(sentence: str) -> bool:
     s = CITE.sub("", sentence).strip()
-    if s.endswith("?") or NON_CLAIM.match(s):
+    if s.endswith("?") or NON_CLAIM.match(s) or FORWARD.search(s):
         return False
     return bool(CLAIM_CUES.search(s))
 

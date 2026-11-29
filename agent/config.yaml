@@ -165,7 +165,7 @@ mcp:
     github:      {url: "https://api.githubcopilot.com/mcp/", token_env: GITHUB_MCP_TOKEN, optional: true}
   # Each agent sees only these tools (A6).
   allowlists:
-    scout:      [search_jobs, get_job]
+    scout:      [search_jobs, get_job, get_policy]
     analyst:    []
     risk:       [get_client_history]
     matcher:    [search_evidence, get_case_study, list_skills]
@@ -174,5 +174,5 @@ mcp:
     critic:     [search_evidence]
     verifier:   [search_evidence]
     compliance: []
-    liaison:    [list_threads, list_messages, free_slots, create_interview_hold, create_email_draft]
+    liaison:    [list_threads, list_messages, search_evidence, free_slots, create_interview_hold, create_email_draft]
     submitter:  [create_proposal_draft, submit_proposal, send_message, get_policy]
