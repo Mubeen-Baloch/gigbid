@@ -24,16 +24,21 @@ tokens = Table(
 )
 
 
-def sync_url() -> str:
+def sync_url(component: str = "tokens") -> str:
+    """Sync engine URL. On Postgres every component shares DATABASE_URL; on SQLite each sync
+    component gets its own file so it never contends with the API's async connections."""
     url = os.getenv("DATABASE_URL", "sqlite:///data/processed/gigbid.sqlite")
-    return url.replace("+aiosqlite", "").replace("+asyncpg", "+psycopg").replace("postgresql://", "postgresql+psycopg://")
+    url = url.replace("+aiosqlite", "").replace("+asyncpg", "+psycopg")
+    if url.startswith("sqlite"):
+        return url.replace(".sqlite", f".{component}.sqlite")
+    return url.replace("postgresql://", "postgresql+psycopg://").replace("postgres://", "postgresql+psycopg://")
 
 
 @lru_cache(maxsize=4)
 def _engine(url: str):
     if url.startswith("sqlite:///"):
         os.makedirs(os.path.dirname(url.removeprefix("sqlite:///")) or ".", exist_ok=True)
-    e = create_engine(url, future=True)
+    e = create_engine(url, future=True, connect_args={"timeout": 30} if url.startswith("sqlite") else {})
     meta.create_all(e)
     return e
 

@@ -136,7 +136,7 @@ policy:
 scheduler:
   gigsim_interval_minutes: 30
   upwork_interval_minutes: 240        # conservative; see docs/RUNBOOK.md
-  max_jobs_per_run: 25
+  max_jobs_per_run: "${SCOUT_MAX_JOBS:-25}"
 
 marketplace:
   mode: "${MARKETPLACE_MODE:-gigsim}"   # gigsim | upwork
@@ -176,3 +176,4 @@ mcp:
     compliance: []
     liaison:    [list_threads, list_messages, search_evidence, free_slots, create_interview_hold, create_email_draft]
     submitter:  [create_proposal_draft, submit_proposal, send_message, get_policy]
+    pipeline:   [list_events, list_proposals, list_threads]

@@ -37,18 +37,19 @@ CREATE TRIGGER audit_no_change BEFORE UPDATE OR DELETE ON mcp_audit_log FOR EACH
 
 def db_url() -> str:
     from apps.api.auth.token_store import sync_url
-    return os.getenv("MARKETPLACE_DB_URL") or sync_url()
+    return os.getenv("MARKETPLACE_DB_URL") or sync_url("marketplace")
 
 
 @lru_cache(maxsize=4)
 def engine(url: str):
     if url.startswith("sqlite:///"):
         os.makedirs(os.path.dirname(url.removeprefix("sqlite:///")) or ".", exist_ok=True)
-    e = create_engine(url, future=True)
+    e = create_engine(url, future=True, connect_args={"timeout": 30} if url.startswith("sqlite") else {})
     if url.startswith("sqlite"):
         @event.listens_for(e, "connect")
         def _wal(dbapi, _):  # noqa: ANN001
             dbapi.execute("PRAGMA journal_mode=WAL")
+            dbapi.execute("PRAGMA busy_timeout=30000")
     meta.create_all(e)
     with e.begin() as c:
         if url.startswith("sqlite"):

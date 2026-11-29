@@ -30,7 +30,7 @@ drafts_t = Table("ws_email_drafts", meta, Column("id", String(40), primary_key=T
 
 def _engine():
     from apps.api.auth.token_store import sync_url
-    url = os.getenv("WORKSPACE_DB_URL") or sync_url()
+    url = os.getenv("WORKSPACE_DB_URL") or sync_url("workspace")
     e = _engines.get(url)
     if e is None:
         e = _engines[url] = create_engine(url, future=True)

@@ -51,6 +51,9 @@ async def test_approve_submits_exactly_once_after_crash():
     url = ckpt("crash")
     async with mcp_sessions() as s:
         world = s["world"]
+        count = lambda: world.db.execute("SELECT COUNT(*) FROM proposals WHERE job_id=? AND status!='draft'",  # noqa: E731
+                                         (job["id"],)).fetchone()[0]
+        n0 = count()
         gw = lambda: ToolGateway(static_sessions(s), user_id="u1")  # noqa: E731
         async with R.open_persistence(url) as (cp, st):
             out = await R.Runner(cp, st).start_bid(make_deps("u1", gw(), PROFILE), job["id"], force=True)
@@ -72,8 +75,7 @@ async def test_approve_submits_exactly_once_after_crash():
             before_submit = next(h for h in hist if h["next"] == ["submit"])
             await r2.replay("bid", R.bid_thread("u1", job["id"]), before_submit["checkpoint_id"],
                             make_deps("u1", gw(), PROFILE))
-        rows = world.db.execute("SELECT COUNT(*) FROM proposals WHERE job_id=? AND status!='draft'", (job["id"],)).fetchone()
-        assert rows[0] == 1
+        assert count() - n0 == 1
 
 
 async def test_edit_is_rechecked_and_learned():
