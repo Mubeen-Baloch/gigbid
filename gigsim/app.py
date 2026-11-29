@@ -49,6 +49,7 @@ class Settings:
         self.rate_per_min = int(os.getenv("GIGSIM_RATE_PER_MIN", "120"))
         self.burst = int(os.getenv("GIGSIM_BURST", "20"))
         self.speed = float(os.getenv("GIGSIM_SPEED", "60"))  # sim seconds per wall second
+        self.start_offset_h = float(os.getenv("GIGSIM_START_OFFSET_HOURS", "0"))  # skip ahead into the stream
         self.policy_version = os.getenv("GIGSIM_POLICY_VERSION", "v1")
         self.admin_token = os.getenv("GIGSIM_ADMIN_TOKEN", "sim-admin")
         self.seed = int(os.getenv("GIGSIM_SEED", "7"))
@@ -76,7 +77,7 @@ class World:
                     self.jobs[j["id"]] = j
         self.policies = yaml.safe_load((HERE / "policy_versions.yaml").read_text())
         self.wall_start = time.time()
-        self.offset = timedelta(0)
+        self.offset = timedelta(hours=s.start_offset_h)
         self.lock = threading.Lock()
         Path(s.db_path).parent.mkdir(parents=True, exist_ok=True)
         self.db = sqlite3.connect(s.db_path, check_same_thread=False, isolation_level=None)

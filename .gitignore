@@ -13,3 +13,4 @@ apps/web/test-results/
 *.sqlite
 *.sqlite-*
 evals/results/tmp/
+apps/web/shots*.mjs
