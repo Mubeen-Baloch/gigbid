@@ -1,0 +1,40 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    env: {GIGBID_PROFILE: fake, PYTHONPATH: .}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: astral-sh/setup-uv@v6
+      - run: uv venv .venv --python 3.12 && uv export --frozen --no-hashes -o req.txt && uv pip install -r req.txt --python .venv/bin/python
+      - name: Lint
+        run: .venv/bin/ruff check .
+      - name: Repository rules (secrets, gigsim unchanged, prompts in files, README numbers)
+        run: .venv/bin/python scripts/check_repo.py
+      - name: Unit, integration and contract tests (incl. MCP schema snapshots)
+        run: .venv/bin/python -m pytest -q
+  web:
+    runs-on: ubuntu-latest
+    env: {GIGBID_PROFILE: fake, PYTHONPATH: .}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm, cache-dependency-path: apps/web/package-lock.json}
+      - run: uv venv .venv --python 3.12 && uv export --frozen --no-hashes -o req.txt && uv pip install -r req.txt --python .venv/bin/python
+      - run: npm ci
+        working-directory: apps/web
+      - name: Typed client is up to date with the API
+        run: .venv/bin/python scripts/export_openapi.py && cd apps/web && npm run gen:api && git diff --exit-code -- openapi.json src/lib/api/schema.d.ts
+      - run: npm run build
+        working-directory: apps/web
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/web
+      - name: Playwright
+        run: PATH=$GITHUB_WORKSPACE/.venv/bin:$PATH npx playwright test
+        working-directory: apps/web
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: playwright-report, path: apps/web/playwright-report}

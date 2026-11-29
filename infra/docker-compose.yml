@@ -1,0 +1,82 @@
+# docker compose -f infra/docker-compose.yml up --build
+# Builds the shared Python image first (service `base`), then everything else from it.
+name: gigbid
+x-py: &py
+  env_file: [{path: ../.env, required: false}]
+  environment: &pyenv
+    DATABASE_URL: postgresql://gigbid:gigbid@postgres:5432/gigbid
+    CHECKPOINT_URL: postgresql://gigbid:gigbid@postgres:5432/gigbid
+    REDIS_URL: redis://redis:6379
+    QDRANT_URL: http://qdrant:6333
+    GIGSIM_URL: http://gigsim:8100
+    OLLAMA_URL: http://ollama:11434
+    PORTFOLIO_MCP_URL: http://mcp-portfolio:8201/mcp
+    MARKETPLACE_MCP_URL: http://mcp-marketplace:8202/mcp
+    WORKSPACE_MCP_URL: http://mcp-workspace:8203/mcp
+    PORTFOLIO_STORE: /app/data/processed/portfolio
+    OTEL_EXPORTER_OTLP_ENDPOINT: http://phoenix:6006
+    TRACE_UI_URL: http://localhost:6006/projects/default/traces
+    MCP_MODE: http
+  volumes: [portfolio:/app/data/processed/portfolio]
+  depends_on:
+    postgres: {condition: service_healthy}
+    redis: {condition: service_started}
+    base: {condition: service_completed_successfully}
+
+services:
+  base:
+    image: gigbid-python-base
+    build: {context: .., dockerfile: infra/docker/python.base.Dockerfile}
+    command: ["true"]
+
+  postgres:
+    image: postgres:16-alpine
+    environment: {POSTGRES_USER: gigbid, POSTGRES_PASSWORD: gigbid, POSTGRES_DB: gigbid}
+    volumes: [pg:/var/lib/postgresql/data]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U gigbid"], interval: 3s, retries: 20}
+  redis:
+    image: redis:7-alpine
+  qdrant:
+    image: qdrant/qdrant:v1.15.0
+    volumes: [qdrant:/qdrant/storage]
+  ollama:
+    image: ollama/ollama:latest
+    volumes: [ollama:/root/.ollama]
+    # pull models once: docker compose exec ollama ollama pull qwen3:4b && ollama pull nomic-embed-text
+  phoenix:
+    image: arizephoenix/phoenix:latest
+    ports: ["6006:6006"]
+
+  gigsim:
+    <<: *py
+    build: {context: .., dockerfile: infra/docker/gigsim.Dockerfile}
+    environment: {<<: *pyenv, GIGSIM_DB: /app/data/processed/gigsim.sqlite}
+    depends_on: {base: {condition: service_completed_successfully}}
+    ports: ["8100:8100"]
+  mcp-portfolio:
+    <<: *py
+    build: {context: .., dockerfile: infra/docker/mcp.Dockerfile}
+    environment: {<<: *pyenv, MCP_SERVER: portfolio, MCP_PORT: "8201"}
+  mcp-marketplace:
+    <<: *py
+    build: {context: .., dockerfile: infra/docker/mcp.Dockerfile}
+    environment: {<<: *pyenv, MCP_SERVER: marketplace, MCP_PORT: "8202"}
+  mcp-workspace:
+    <<: *py
+    build: {context: .., dockerfile: infra/docker/mcp.Dockerfile}
+    environment: {<<: *pyenv, MCP_SERVER: workspace, MCP_PORT: "8203"}
+  api:
+    <<: *py
+    build: {context: .., dockerfile: infra/docker/api.Dockerfile}
+    environment: {<<: *pyenv, TASK_BACKEND: arq}
+    ports: ["8000:8000"]
+  worker:
+    <<: *py
+    build: {context: .., dockerfile: infra/docker/worker.Dockerfile}
+    environment: {<<: *pyenv, TASK_BACKEND: arq}
+  web:
+    build: {context: .., dockerfile: infra/docker/web.Dockerfile}
+    ports: ["8080:80"]
+    depends_on: [api]
+
+volumes: {pg: {}, qdrant: {}, ollama: {}, portfolio: {}}

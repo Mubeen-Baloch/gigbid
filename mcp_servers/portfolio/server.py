@@ -46,5 +46,13 @@ def list_skills(tenant: str | None = None) -> list[tools.SkillOut]:
 resources.register(mcp)
 prompts.register(mcp)
 
+def main() -> None:
+    """Console entry point (`gigbid-portfolio-mcp [stdio|http]`, default stdio for desktop hosts)."""
+    import sys
+    if len(sys.argv) == 1:
+        sys.argv.append("stdio")
+    serve(mcp, "portfolio", 8201)
+
+
 if __name__ == "__main__":
     serve(mcp, "portfolio", 8201)
