@@ -1,0 +1,24 @@
+{
+  "persona": "data_analyst",
+  "name": "Sara Malik",
+  "title": "Data Analyst",
+  "hourly_floor": 20,
+  "hourly_target": 38,
+  "skills": [
+    "SQL",
+    "Python",
+    "pandas",
+    "Power BI",
+    "Tableau",
+    "Excel",
+    "dbt",
+    "Looker",
+    "statistics",
+    "Google Analytics"
+  ],
+  "categories": [
+    "bi_dashboards",
+    "data_cleaning",
+    "analytics_engineering"
+  ]
+}

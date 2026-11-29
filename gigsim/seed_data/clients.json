@@ -1,0 +1,3962 @@
+[
+ {
+  "id": "cl-0001",
+  "name": "North Systems",
+  "industry": "saas",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 572.39,
+  "hires": 1,
+  "avg_rating_given": 4.9,
+  "member_since": "2021-10-30T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 0.96,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.85
+  }
+ },
+ {
+  "id": "cl-0002",
+  "name": "Pixel Finance",
+  "industry": "fintech",
+  "country": "Singapore",
+  "payment_verified": false,
+  "total_spent": 88744.45,
+  "hires": 40,
+  "avg_rating_given": 4.4,
+  "member_since": "2022-07-01T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.35,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.75
+  }
+ },
+ {
+  "id": "cl-0003",
+  "name": "Vertex Labs",
+  "industry": "fintech",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2026-02-13T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 0.98,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.63
+  }
+ },
+ {
+  "id": "cl-0004",
+  "name": "Harbor Logistics",
+  "industry": "fintech",
+  "country": "Canada",
+  "payment_verified": false,
+  "total_spent": 3571.81,
+  "hires": 1,
+  "avg_rating_given": 4.4,
+  "member_since": "2021-10-28T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.14,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.88
+  }
+ },
+ {
+  "id": "cl-0005",
+  "name": "Pixel Legal",
+  "industry": "marketing",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 3615.21,
+  "hires": 1,
+  "avg_rating_given": 4.3,
+  "member_since": "2022-08-23T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 0.97,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.57
+  }
+ },
+ {
+  "id": "cl-0006",
+  "name": "North Analytics",
+  "industry": "marketing",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 1276.59,
+  "hires": 1,
+  "avg_rating_given": 4.7,
+  "member_since": "2025-11-18T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.01,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.47
+  }
+ },
+ {
+  "id": "cl-0007",
+  "name": "Blue Studio",
+  "industry": "legal",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 67006.32,
+  "hires": 40,
+  "avg_rating_given": 4.1,
+  "member_since": "2023-09-01T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.39,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.84
+  }
+ },
+ {
+  "id": "cl-0008",
+  "name": "North Studio",
+  "industry": "logistics",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 5163.52,
+  "hires": 3,
+  "avg_rating_given": 4.0,
+  "member_since": "2022-02-06T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.27,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.31
+  }
+ },
+ {
+  "id": "cl-0009",
+  "name": "Pixel Health",
+  "industry": "logistics",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 24999.48,
+  "hires": 15,
+  "avg_rating_given": 4.8,
+  "member_since": "2026-05-30T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.17,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.75
+  }
+ },
+ {
+  "id": "cl-0010",
+  "name": "Vertex Logistics",
+  "industry": "healthcare",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 10018.72,
+  "hires": 8,
+  "avg_rating_given": 4.1,
+  "member_since": "2026-05-09T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.31,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.77
+  }
+ },
+ {
+  "id": "cl-0011",
+  "name": "Cedar Retail",
+  "industry": "retail",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 27519.96,
+  "hires": 8,
+  "avg_rating_given": 4.3,
+  "member_since": "2019-07-04T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.17,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.45
+  }
+ },
+ {
+  "id": "cl-0012",
+  "name": "Pixel Legal",
+  "industry": "fintech",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 6975.24,
+  "hires": 3,
+  "avg_rating_given": 4.6,
+  "member_since": "2023-08-04T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.26,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.43
+  }
+ },
+ {
+  "id": "cl-0013",
+  "name": "Summit Systems",
+  "industry": "healthcare",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 2501.54,
+  "hires": 1,
+  "avg_rating_given": 4.9,
+  "member_since": "2020-03-07T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.26,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.68
+  }
+ },
+ {
+  "id": "cl-0014",
+  "name": "Orbit Retail",
+  "industry": "fintech",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 829.51,
+  "hires": 1,
+  "avg_rating_given": 4.1,
+  "member_since": "2023-10-30T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 0.93,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.85
+  }
+ },
+ {
+  "id": "cl-0015",
+  "name": "Bright Labs",
+  "industry": "fintech",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2026-04-24T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.05,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.71
+  }
+ },
+ {
+  "id": "cl-0016",
+  "name": "Nimbus Systems",
+  "industry": "fintech",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2020-02-19T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.37,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.66
+  }
+ },
+ {
+  "id": "cl-0017",
+  "name": "Nimbus Legal",
+  "industry": "logistics",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2024-08-07T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 0.99,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.58
+  }
+ },
+ {
+  "id": "cl-0018",
+  "name": "Blue Media",
+  "industry": "fintech",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 2433.49,
+  "hires": 1,
+  "avg_rating_given": 4.7,
+  "member_since": "2024-01-10T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.05,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.57
+  }
+ },
+ {
+  "id": "cl-0019",
+  "name": "Pixel Systems",
+  "industry": "saas",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 3565.31,
+  "hires": 1,
+  "avg_rating_given": 4.3,
+  "member_since": "2025-12-11T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.19,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.8
+  }
+ },
+ {
+  "id": "cl-0020",
+  "name": "Atlas Finance",
+  "industry": "marketing",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 46057.34,
+  "hires": 15,
+  "avg_rating_given": 4.1,
+  "member_since": "2024-05-24T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.14,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.31
+  }
+ },
+ {
+  "id": "cl-0021",
+  "name": "Harbor Studio",
+  "industry": "saas",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 31491.99,
+  "hires": 8,
+  "avg_rating_given": 4.8,
+  "member_since": "2024-10-27T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 0.98,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.49
+  }
+ },
+ {
+  "id": "cl-0022",
+  "name": "Pixel Labs",
+  "industry": "legal",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2026-02-16T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 0.94,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.49
+  }
+ },
+ {
+  "id": "cl-0023",
+  "name": "Summit Media",
+  "industry": "saas",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 9257.07,
+  "hires": 3,
+  "avg_rating_given": 4.5,
+  "member_since": "2023-09-02T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.37,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.88
+  }
+ },
+ {
+  "id": "cl-0024",
+  "name": "Nimbus Health",
+  "industry": "saas",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 24398.75,
+  "hires": 15,
+  "avg_rating_given": 4.6,
+  "member_since": "2025-04-07T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.32,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.41
+  }
+ },
+ {
+  "id": "cl-0025",
+  "name": "Bright Finance",
+  "industry": "saas",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 1219.08,
+  "hires": 3,
+  "avg_rating_given": 4.7,
+  "member_since": "2022-02-12T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.1,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.48
+  }
+ },
+ {
+  "id": "cl-0026",
+  "name": "Orbit Studio",
+  "industry": "marketing",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 2847.07,
+  "hires": 1,
+  "avg_rating_given": 3.9,
+  "member_since": "2024-04-27T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.11,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.39
+  }
+ },
+ {
+  "id": "cl-0027",
+  "name": "Bright Finance",
+  "industry": "marketing",
+  "country": "Germany",
+  "payment_verified": false,
+  "total_spent": 10628.32,
+  "hires": 3,
+  "avg_rating_given": 3.9,
+  "member_since": "2022-03-06T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.17,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.35
+  }
+ },
+ {
+  "id": "cl-0028",
+  "name": "Orbit Legal",
+  "industry": "saas",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2025-07-16T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 0.95,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.42
+  }
+ },
+ {
+  "id": "cl-0029",
+  "name": "Cedar Health",
+  "industry": "marketing",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 124882.63,
+  "hires": 40,
+  "avg_rating_given": 4.7,
+  "member_since": "2019-03-19T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 0.96,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.77
+  }
+ },
+ {
+  "id": "cl-0030",
+  "name": "Atlas Analytics",
+  "industry": "edtech",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2024-07-23T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.28,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.55
+  }
+ },
+ {
+  "id": "cl-0031",
+  "name": "Harbor Health",
+  "industry": "legal",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 3013.58,
+  "hires": 1,
+  "avg_rating_given": 3.6,
+  "member_since": "2026-09-17T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.03,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.77
+  }
+ },
+ {
+  "id": "cl-0032",
+  "name": "Orbit Systems",
+  "industry": "logistics",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2019-03-02T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 0.98,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.53
+  }
+ },
+ {
+  "id": "cl-0033",
+  "name": "Blue Finance",
+  "industry": "legal",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 1607.07,
+  "hires": 1,
+  "avg_rating_given": 4.3,
+  "member_since": "2022-10-15T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.11,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.31
+  }
+ },
+ {
+  "id": "cl-0034",
+  "name": "Atlas Systems",
+  "industry": "retail",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 3114.27,
+  "hires": 1,
+  "avg_rating_given": 4.6,
+  "member_since": "2021-01-28T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.0,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.61
+  }
+ },
+ {
+  "id": "cl-0035",
+  "name": "Pixel Systems",
+  "industry": "retail",
+  "country": "Australia",
+  "payment_verified": false,
+  "total_spent": 1549.94,
+  "hires": 1,
+  "avg_rating_given": 4.8,
+  "member_since": "2018-08-31T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.2,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.65
+  }
+ },
+ {
+  "id": "cl-0036",
+  "name": "Cedar Media",
+  "industry": "marketing",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 4692.78,
+  "hires": 15,
+  "avg_rating_given": 4.0,
+  "member_since": "2021-07-29T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.12,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.84
+  }
+ },
+ {
+  "id": "cl-0037",
+  "name": "North Media",
+  "industry": "marketing",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2025-07-08T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.39,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.6
+  }
+ },
+ {
+  "id": "cl-0038",
+  "name": "North Media",
+  "industry": "marketing",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2020-11-05T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.16,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.56
+  }
+ },
+ {
+  "id": "cl-0039",
+  "name": "Acme Legal",
+  "industry": "logistics",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2020-09-13T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.16,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.77
+  }
+ },
+ {
+  "id": "cl-0040",
+  "name": "Vertex Finance",
+  "industry": "saas",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 27644.99,
+  "hires": 8,
+  "avg_rating_given": 4.1,
+  "member_since": "2020-08-14T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.34,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.69
+  }
+ },
+ {
+  "id": "cl-0041",
+  "name": "Atlas Retail",
+  "industry": "retail",
+  "country": "United Kingdom",
+  "payment_verified": false,
+  "total_spent": 3118.33,
+  "hires": 1,
+  "avg_rating_given": 3.8,
+  "member_since": "2026-06-10T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.33,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.53
+  }
+ },
+ {
+  "id": "cl-0042",
+  "name": "North Labs",
+  "industry": "fintech",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 6308.37,
+  "hires": 8,
+  "avg_rating_given": 5.0,
+  "member_since": "2024-01-08T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.34,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.47
+  }
+ },
+ {
+  "id": "cl-0043",
+  "name": "Cedar Logistics",
+  "industry": "marketing",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 2559.32,
+  "hires": 1,
+  "avg_rating_given": 3.9,
+  "member_since": "2025-05-21T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.08,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.59
+  }
+ },
+ {
+  "id": "cl-0044",
+  "name": "Summit Finance",
+  "industry": "edtech",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 6922.9,
+  "hires": 15,
+  "avg_rating_given": 3.9,
+  "member_since": "2019-01-06T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.08,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.74
+  }
+ },
+ {
+  "id": "cl-0045",
+  "name": "Summit Studio",
+  "industry": "healthcare",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 2099.97,
+  "hires": 1,
+  "avg_rating_given": 4.3,
+  "member_since": "2019-11-08T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 0.9,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.44
+  }
+ },
+ {
+  "id": "cl-0046",
+  "name": "Vertex Health",
+  "industry": "edtech",
+  "country": "United States",
+  "payment_verified": false,
+  "total_spent": 23195.67,
+  "hires": 8,
+  "avg_rating_given": 3.9,
+  "member_since": "2020-11-23T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.38,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.55
+  }
+ },
+ {
+  "id": "cl-0047",
+  "name": "Vertex Media",
+  "industry": "saas",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 110211.87,
+  "hires": 40,
+  "avg_rating_given": 4.2,
+  "member_since": "2024-05-05T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.06,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.41
+  }
+ },
+ {
+  "id": "cl-0048",
+  "name": "Summit Health",
+  "industry": "edtech",
+  "country": "United States",
+  "payment_verified": false,
+  "total_spent": 3229.14,
+  "hires": 3,
+  "avg_rating_given": 3.6,
+  "member_since": "2022-03-12T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 0.94,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.39
+  }
+ },
+ {
+  "id": "cl-0049",
+  "name": "Nimbus Systems",
+  "industry": "retail",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2021-05-05T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.4,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.85
+  }
+ },
+ {
+  "id": "cl-0050",
+  "name": "Nimbus Finance",
+  "industry": "logistics",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2024-08-03T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.11,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.39
+  }
+ },
+ {
+  "id": "cl-0051",
+  "name": "Blue Retail",
+  "industry": "legal",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 13108.18,
+  "hires": 8,
+  "avg_rating_given": 4.3,
+  "member_since": "2025-06-25T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.19,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.52
+  }
+ },
+ {
+  "id": "cl-0052",
+  "name": "North Logistics",
+  "industry": "marketing",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 3597.88,
+  "hires": 3,
+  "avg_rating_given": 3.7,
+  "member_since": "2019-03-09T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.06,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.74
+  }
+ },
+ {
+  "id": "cl-0053",
+  "name": "Pixel Health",
+  "industry": "saas",
+  "country": "United Kingdom",
+  "payment_verified": false,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2025-08-02T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.02,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.89
+  }
+ },
+ {
+  "id": "cl-0054",
+  "name": "Blue Retail",
+  "industry": "legal",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 140746.64,
+  "hires": 40,
+  "avg_rating_given": 4.7,
+  "member_since": "2022-09-06T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.05,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.45
+  }
+ },
+ {
+  "id": "cl-0055",
+  "name": "Pixel Legal",
+  "industry": "legal",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 57016.12,
+  "hires": 15,
+  "avg_rating_given": 3.8,
+  "member_since": "2023-08-17T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.09,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.46
+  }
+ },
+ {
+  "id": "cl-0056",
+  "name": "Blue Finance",
+  "industry": "legal",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2019-06-08T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 0.94,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.79
+  }
+ },
+ {
+  "id": "cl-0057",
+  "name": "Summit Health",
+  "industry": "saas",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 6924.3,
+  "hires": 3,
+  "avg_rating_given": 4.7,
+  "member_since": "2022-06-17T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.13,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.69
+  }
+ },
+ {
+  "id": "cl-0058",
+  "name": "North Analytics",
+  "industry": "legal",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 18436.06,
+  "hires": 8,
+  "avg_rating_given": 3.9,
+  "member_since": "2018-10-03T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 0.97,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.39
+  }
+ },
+ {
+  "id": "cl-0059",
+  "name": "Summit Media",
+  "industry": "logistics",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 19690.35,
+  "hires": 15,
+  "avg_rating_given": 4.1,
+  "member_since": "2025-10-12T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.18,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.36
+  }
+ },
+ {
+  "id": "cl-0060",
+  "name": "Pixel Legal",
+  "industry": "healthcare",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 15311.55,
+  "hires": 8,
+  "avg_rating_given": 4.7,
+  "member_since": "2019-09-04T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.16,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.79
+  }
+ },
+ {
+  "id": "cl-0061",
+  "name": "Orbit Media",
+  "industry": "fintech",
+  "country": "Germany",
+  "payment_verified": false,
+  "total_spent": 100488.81,
+  "hires": 40,
+  "avg_rating_given": 4.3,
+  "member_since": "2022-01-07T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.31,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.36
+  }
+ },
+ {
+  "id": "cl-0062",
+  "name": "Pixel Logistics",
+  "industry": "saas",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 3070.93,
+  "hires": 1,
+  "avg_rating_given": 3.9,
+  "member_since": "2020-03-28T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.11,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.45
+  }
+ },
+ {
+  "id": "cl-0063",
+  "name": "Acme Studio",
+  "industry": "edtech",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 2629.07,
+  "hires": 1,
+  "avg_rating_given": 4.0,
+  "member_since": "2020-11-01T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.39,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.4
+  }
+ },
+ {
+  "id": "cl-0064",
+  "name": "Atlas Legal",
+  "industry": "saas",
+  "country": "Australia",
+  "payment_verified": false,
+  "total_spent": 21415.34,
+  "hires": 8,
+  "avg_rating_given": 4.6,
+  "member_since": "2024-09-29T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.39,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.81
+  }
+ },
+ {
+  "id": "cl-0065",
+  "name": "Atlas Legal",
+  "industry": "logistics",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2019-12-11T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 0.97,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.74
+  }
+ },
+ {
+  "id": "cl-0066",
+  "name": "Vertex Analytics",
+  "industry": "legal",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 1943.31,
+  "hires": 1,
+  "avg_rating_given": 4.3,
+  "member_since": "2025-04-17T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.34,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.85
+  }
+ },
+ {
+  "id": "cl-0067",
+  "name": "Blue Retail",
+  "industry": "logistics",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2020-12-09T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.18,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.44
+  }
+ },
+ {
+  "id": "cl-0068",
+  "name": "Blue Legal",
+  "industry": "edtech",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 1972.43,
+  "hires": 1,
+  "avg_rating_given": 4.3,
+  "member_since": "2020-05-29T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.0,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.88
+  }
+ },
+ {
+  "id": "cl-0069",
+  "name": "Vertex Labs",
+  "industry": "healthcare",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2023-04-27T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.13,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.57
+  }
+ },
+ {
+  "id": "cl-0070",
+  "name": "Atlas Retail",
+  "industry": "saas",
+  "country": "Netherlands",
+  "payment_verified": false,
+  "total_spent": 48885.63,
+  "hires": 15,
+  "avg_rating_given": 4.9,
+  "member_since": "2024-03-21T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 0.98,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.42
+  }
+ },
+ {
+  "id": "cl-0071",
+  "name": "Bright Media",
+  "industry": "fintech",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 1991.22,
+  "hires": 1,
+  "avg_rating_given": 4.1,
+  "member_since": "2019-06-03T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 0.99,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.37
+  }
+ },
+ {
+  "id": "cl-0072",
+  "name": "Acme Finance",
+  "industry": "edtech",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2018-08-07T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.26,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.46
+  }
+ },
+ {
+  "id": "cl-0073",
+  "name": "Nimbus Health",
+  "industry": "saas",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2022-10-13T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.06,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.71
+  }
+ },
+ {
+  "id": "cl-0074",
+  "name": "Bright Media",
+  "industry": "saas",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 3091.15,
+  "hires": 1,
+  "avg_rating_given": 3.9,
+  "member_since": "2021-03-29T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.31,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.33
+  }
+ },
+ {
+  "id": "cl-0075",
+  "name": "North Retail",
+  "industry": "edtech",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 118525.1,
+  "hires": 40,
+  "avg_rating_given": 4.9,
+  "member_since": "2025-01-07T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.01,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.31
+  }
+ },
+ {
+  "id": "cl-0076",
+  "name": "Pixel Health",
+  "industry": "legal",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 605.5,
+  "hires": 1,
+  "avg_rating_given": 3.6,
+  "member_since": "2021-02-18T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 0.92,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.63
+  }
+ },
+ {
+  "id": "cl-0077",
+  "name": "Acme Analytics",
+  "industry": "fintech",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 5681.46,
+  "hires": 15,
+  "avg_rating_given": 5.0,
+  "member_since": "2025-11-08T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.08,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.4
+  }
+ },
+ {
+  "id": "cl-0078",
+  "name": "Pixel Logistics",
+  "industry": "legal",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 2409.67,
+  "hires": 1,
+  "avg_rating_given": 4.9,
+  "member_since": "2019-05-05T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.28,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.9
+  }
+ },
+ {
+  "id": "cl-0079",
+  "name": "Vertex Analytics",
+  "industry": "marketing",
+  "country": "Singapore",
+  "payment_verified": false,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2026-01-14T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.26,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.67
+  }
+ },
+ {
+  "id": "cl-0080",
+  "name": "Pixel Legal",
+  "industry": "retail",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2019-09-05T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.12,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.57
+  }
+ },
+ {
+  "id": "cl-0081",
+  "name": "Pixel Systems",
+  "industry": "retail",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 1341.43,
+  "hires": 3,
+  "avg_rating_given": 4.8,
+  "member_since": "2023-11-07T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.09,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.47
+  }
+ },
+ {
+  "id": "cl-0082",
+  "name": "Acme Legal",
+  "industry": "retail",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2023-07-26T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.1,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.52
+  }
+ },
+ {
+  "id": "cl-0083",
+  "name": "North Media",
+  "industry": "saas",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 6488.72,
+  "hires": 8,
+  "avg_rating_given": 3.8,
+  "member_since": "2021-12-21T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 0.99,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.47
+  }
+ },
+ {
+  "id": "cl-0084",
+  "name": "Nimbus Legal",
+  "industry": "healthcare",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 17342.88,
+  "hires": 8,
+  "avg_rating_given": 4.8,
+  "member_since": "2025-08-11T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.28,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.81
+  }
+ },
+ {
+  "id": "cl-0085",
+  "name": "Cedar Legal",
+  "industry": "retail",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 1240.35,
+  "hires": 1,
+  "avg_rating_given": 4.8,
+  "member_since": "2025-12-01T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.33,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.72
+  }
+ },
+ {
+  "id": "cl-0086",
+  "name": "Acme Analytics",
+  "industry": "saas",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 13142.19,
+  "hires": 8,
+  "avg_rating_given": 3.7,
+  "member_since": "2018-09-21T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 0.91,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.49
+  }
+ },
+ {
+  "id": "cl-0087",
+  "name": "Blue Media",
+  "industry": "saas",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 12269.45,
+  "hires": 15,
+  "avg_rating_given": 4.5,
+  "member_since": "2023-06-09T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.23,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.85
+  }
+ },
+ {
+  "id": "cl-0088",
+  "name": "Vertex Finance",
+  "industry": "logistics",
+  "country": "Australia",
+  "payment_verified": false,
+  "total_spent": 40353.52,
+  "hires": 15,
+  "avg_rating_given": 4.8,
+  "member_since": "2025-07-13T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.27,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.69
+  }
+ },
+ {
+  "id": "cl-0089",
+  "name": "Nimbus Studio",
+  "industry": "logistics",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 23051.74,
+  "hires": 8,
+  "avg_rating_given": 3.9,
+  "member_since": "2026-07-09T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 0.92,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.41
+  }
+ },
+ {
+  "id": "cl-0090",
+  "name": "Orbit Finance",
+  "industry": "saas",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2024-11-22T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.26,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.39
+  }
+ },
+ {
+  "id": "cl-0091",
+  "name": "Harbor Retail",
+  "industry": "fintech",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2018-11-17T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.23,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.87
+  }
+ },
+ {
+  "id": "cl-0092",
+  "name": "Blue Studio",
+  "industry": "saas",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 4236.81,
+  "hires": 3,
+  "avg_rating_given": 4.5,
+  "member_since": "2025-05-20T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.04,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.64
+  }
+ },
+ {
+  "id": "cl-0093",
+  "name": "Pixel Retail",
+  "industry": "edtech",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2025-05-23T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.35,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.42
+  }
+ },
+ {
+  "id": "cl-0094",
+  "name": "Acme Systems",
+  "industry": "saas",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2023-10-06T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.38,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.72
+  }
+ },
+ {
+  "id": "cl-0095",
+  "name": "Cedar Finance",
+  "industry": "edtech",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 1384.38,
+  "hires": 3,
+  "avg_rating_given": 4.2,
+  "member_since": "2023-12-27T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.23,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.43
+  }
+ },
+ {
+  "id": "cl-0096",
+  "name": "Vertex Retail",
+  "industry": "marketing",
+  "country": "United Kingdom",
+  "payment_verified": false,
+  "total_spent": 2213.09,
+  "hires": 1,
+  "avg_rating_given": 3.7,
+  "member_since": "2023-09-05T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.31,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.68
+  }
+ },
+ {
+  "id": "cl-0097",
+  "name": "Orbit Logistics",
+  "industry": "saas",
+  "country": "United Kingdom",
+  "payment_verified": false,
+  "total_spent": 52706.71,
+  "hires": 15,
+  "avg_rating_given": 4.5,
+  "member_since": "2019-02-25T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 0.91,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.39
+  }
+ },
+ {
+  "id": "cl-0098",
+  "name": "Vertex Logistics",
+  "industry": "retail",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 21017.91,
+  "hires": 15,
+  "avg_rating_given": 4.5,
+  "member_since": "2021-12-12T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.16,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.84
+  }
+ },
+ {
+  "id": "cl-0099",
+  "name": "North Studio",
+  "industry": "healthcare",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 112067.52,
+  "hires": 40,
+  "avg_rating_given": 4.1,
+  "member_since": "2025-01-29T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.32,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.79
+  }
+ },
+ {
+  "id": "cl-0100",
+  "name": "Pixel Systems",
+  "industry": "healthcare",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 9967.85,
+  "hires": 8,
+  "avg_rating_given": 3.6,
+  "member_since": "2020-01-02T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.32,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.81
+  }
+ },
+ {
+  "id": "cl-0101",
+  "name": "Atlas Legal",
+  "industry": "edtech",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 6258.15,
+  "hires": 8,
+  "avg_rating_given": 4.6,
+  "member_since": "2025-11-07T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.25,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.86
+  }
+ },
+ {
+  "id": "cl-0102",
+  "name": "Orbit Analytics",
+  "industry": "saas",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2022-04-12T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.27,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.51
+  }
+ },
+ {
+  "id": "cl-0103",
+  "name": "Nimbus Finance",
+  "industry": "legal",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 43059.74,
+  "hires": 15,
+  "avg_rating_given": 3.9,
+  "member_since": "2020-11-26T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 0.9,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.64
+  }
+ },
+ {
+  "id": "cl-0104",
+  "name": "Vertex Finance",
+  "industry": "retail",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2020-02-22T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.37,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.88
+  }
+ },
+ {
+  "id": "cl-0105",
+  "name": "Summit Studio",
+  "industry": "fintech",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2025-11-05T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.23,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.43
+  }
+ },
+ {
+  "id": "cl-0106",
+  "name": "Cedar Labs",
+  "industry": "legal",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 688.14,
+  "hires": 1,
+  "avg_rating_given": 4.8,
+  "member_since": "2019-04-16T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.03,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.38
+  }
+ },
+ {
+  "id": "cl-0107",
+  "name": "Harbor Studio",
+  "industry": "fintech",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2023-02-13T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.37,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.82
+  }
+ },
+ {
+  "id": "cl-0108",
+  "name": "Atlas Retail",
+  "industry": "logistics",
+  "country": "Canada",
+  "payment_verified": false,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2026-07-31T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.06,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.76
+  }
+ },
+ {
+  "id": "cl-0109",
+  "name": "Vertex Systems",
+  "industry": "healthcare",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2026-03-30T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.15,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.74
+  }
+ },
+ {
+  "id": "cl-0110",
+  "name": "Harbor Retail",
+  "industry": "retail",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 9624.37,
+  "hires": 3,
+  "avg_rating_given": 4.1,
+  "member_since": "2020-03-13T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.33,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.8
+  }
+ },
+ {
+  "id": "cl-0111",
+  "name": "Bright Finance",
+  "industry": "legal",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 998.52,
+  "hires": 1,
+  "avg_rating_given": 4.4,
+  "member_since": "2021-03-21T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.25,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.67
+  }
+ },
+ {
+  "id": "cl-0112",
+  "name": "Atlas Media",
+  "industry": "saas",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 5518.03,
+  "hires": 3,
+  "avg_rating_given": 4.7,
+  "member_since": "2022-11-11T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.02,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.43
+  }
+ },
+ {
+  "id": "cl-0113",
+  "name": "Atlas Labs",
+  "industry": "edtech",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2021-09-20T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.08,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.8
+  }
+ },
+ {
+  "id": "cl-0114",
+  "name": "Pixel Labs",
+  "industry": "legal",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 44692.99,
+  "hires": 15,
+  "avg_rating_given": 4.5,
+  "member_since": "2022-02-03T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.3,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.34
+  }
+ },
+ {
+  "id": "cl-0115",
+  "name": "Pixel Retail",
+  "industry": "fintech",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 30738.24,
+  "hires": 8,
+  "avg_rating_given": 4.6,
+  "member_since": "2018-11-19T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.35,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.78
+  }
+ },
+ {
+  "id": "cl-0116",
+  "name": "Atlas Finance",
+  "industry": "retail",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 9254.71,
+  "hires": 8,
+  "avg_rating_given": 4.9,
+  "member_since": "2019-05-16T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 0.94,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.65
+  }
+ },
+ {
+  "id": "cl-0117",
+  "name": "Vertex Analytics",
+  "industry": "fintech",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 44453.63,
+  "hires": 15,
+  "avg_rating_given": 4.1,
+  "member_since": "2022-07-29T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.13,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.53
+  }
+ },
+ {
+  "id": "cl-0118",
+  "name": "Bright Legal",
+  "industry": "healthcare",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 27075.8,
+  "hires": 15,
+  "avg_rating_given": 4.8,
+  "member_since": "2025-05-12T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 0.93,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.82
+  }
+ },
+ {
+  "id": "cl-0119",
+  "name": "Blue Systems",
+  "industry": "retail",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 2363.37,
+  "hires": 1,
+  "avg_rating_given": 3.6,
+  "member_since": "2026-01-12T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.26,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.88
+  }
+ },
+ {
+  "id": "cl-0120",
+  "name": "Harbor Analytics",
+  "industry": "healthcare",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 133525.82,
+  "hires": 40,
+  "avg_rating_given": 4.6,
+  "member_since": "2020-01-08T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.29,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.55
+  }
+ },
+ {
+  "id": "cl-0121",
+  "name": "Nimbus Media",
+  "industry": "logistics",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2019-04-23T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.19,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.77
+  }
+ },
+ {
+  "id": "cl-0122",
+  "name": "Cedar Labs",
+  "industry": "saas",
+  "country": "Australia",
+  "payment_verified": false,
+  "total_spent": 112978.11,
+  "hires": 40,
+  "avg_rating_given": 3.7,
+  "member_since": "2022-12-26T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 0.97,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.44
+  }
+ },
+ {
+  "id": "cl-0123",
+  "name": "North Studio",
+  "industry": "logistics",
+  "country": "Australia",
+  "payment_verified": false,
+  "total_spent": 61496.11,
+  "hires": 40,
+  "avg_rating_given": 4.3,
+  "member_since": "2023-05-12T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.1,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.88
+  }
+ },
+ {
+  "id": "cl-0124",
+  "name": "Bright Systems",
+  "industry": "edtech",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2022-06-17T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.24,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.68
+  }
+ },
+ {
+  "id": "cl-0125",
+  "name": "Cedar Media",
+  "industry": "legal",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2023-08-02T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.11,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.88
+  }
+ },
+ {
+  "id": "cl-0126",
+  "name": "Pixel Legal",
+  "industry": "healthcare",
+  "country": "UAE",
+  "payment_verified": false,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2023-12-06T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.05,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.86
+  }
+ },
+ {
+  "id": "cl-0127",
+  "name": "Harbor Finance",
+  "industry": "saas",
+  "country": "Singapore",
+  "payment_verified": false,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2023-03-22T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 0.9,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.6
+  }
+ },
+ {
+  "id": "cl-0128",
+  "name": "Vertex Finance",
+  "industry": "saas",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 2805.16,
+  "hires": 1,
+  "avg_rating_given": 4.3,
+  "member_since": "2018-08-23T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.15,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.67
+  }
+ },
+ {
+  "id": "cl-0129",
+  "name": "Bright Legal",
+  "industry": "edtech",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 27742.95,
+  "hires": 8,
+  "avg_rating_given": 3.7,
+  "member_since": "2020-06-30T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.09,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.63
+  }
+ },
+ {
+  "id": "cl-0130",
+  "name": "Vertex Media",
+  "industry": "saas",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 3778.33,
+  "hires": 1,
+  "avg_rating_given": 4.3,
+  "member_since": "2020-03-04T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 0.93,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.35
+  }
+ },
+ {
+  "id": "cl-0131",
+  "name": "Vertex Systems",
+  "industry": "edtech",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 3182.73,
+  "hires": 3,
+  "avg_rating_given": 4.3,
+  "member_since": "2019-12-07T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.11,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.31
+  }
+ },
+ {
+  "id": "cl-0132",
+  "name": "Atlas Logistics",
+  "industry": "edtech",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 142946.49,
+  "hires": 40,
+  "avg_rating_given": 3.9,
+  "member_since": "2020-10-27T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.03,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.76
+  }
+ },
+ {
+  "id": "cl-0133",
+  "name": "Vertex Finance",
+  "industry": "edtech",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 31068.39,
+  "hires": 8,
+  "avg_rating_given": 4.4,
+  "member_since": "2021-10-15T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.3,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.52
+  }
+ },
+ {
+  "id": "cl-0134",
+  "name": "Cedar Analytics",
+  "industry": "edtech",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 36135.7,
+  "hires": 15,
+  "avg_rating_given": 3.8,
+  "member_since": "2022-10-09T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.24,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.64
+  }
+ },
+ {
+  "id": "cl-0135",
+  "name": "North Labs",
+  "industry": "edtech",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 23594.02,
+  "hires": 8,
+  "avg_rating_given": 4.1,
+  "member_since": "2024-07-08T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.37,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.86
+  }
+ },
+ {
+  "id": "cl-0136",
+  "name": "Blue Labs",
+  "industry": "marketing",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 57421.18,
+  "hires": 15,
+  "avg_rating_given": 3.9,
+  "member_since": "2026-08-12T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.14,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.6
+  }
+ },
+ {
+  "id": "cl-0137",
+  "name": "Orbit Legal",
+  "industry": "logistics",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 5185.63,
+  "hires": 3,
+  "avg_rating_given": 3.9,
+  "member_since": "2020-10-12T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.0,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.32
+  }
+ },
+ {
+  "id": "cl-0138",
+  "name": "Summit Legal",
+  "industry": "saas",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 23381.42,
+  "hires": 8,
+  "avg_rating_given": 4.9,
+  "member_since": "2021-08-20T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.34,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.46
+  }
+ },
+ {
+  "id": "cl-0139",
+  "name": "Orbit Media",
+  "industry": "retail",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2020-08-12T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.0,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.71
+  }
+ },
+ {
+  "id": "cl-0140",
+  "name": "Orbit Finance",
+  "industry": "fintech",
+  "country": "Germany",
+  "payment_verified": false,
+  "total_spent": 1513.79,
+  "hires": 1,
+  "avg_rating_given": 3.8,
+  "member_since": "2023-12-08T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 0.94,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.64
+  }
+ },
+ {
+  "id": "cl-0141",
+  "name": "Blue Systems",
+  "industry": "fintech",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 55345.63,
+  "hires": 15,
+  "avg_rating_given": 4.4,
+  "member_since": "2025-10-22T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.15,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.8
+  }
+ },
+ {
+  "id": "cl-0142",
+  "name": "Summit Retail",
+  "industry": "legal",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 29229.16,
+  "hires": 15,
+  "avg_rating_given": 4.0,
+  "member_since": "2024-11-24T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.39,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.71
+  }
+ },
+ {
+  "id": "cl-0143",
+  "name": "Bright Logistics",
+  "industry": "legal",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 7539.37,
+  "hires": 8,
+  "avg_rating_given": 4.7,
+  "member_since": "2019-04-15T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.21,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.33
+  }
+ },
+ {
+  "id": "cl-0144",
+  "name": "Pixel Studio",
+  "industry": "healthcare",
+  "country": "Canada",
+  "payment_verified": false,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2026-08-24T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.38,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.84
+  }
+ },
+ {
+  "id": "cl-0145",
+  "name": "Blue Logistics",
+  "industry": "logistics",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2020-09-07T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.19,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.84
+  }
+ },
+ {
+  "id": "cl-0146",
+  "name": "Orbit Media",
+  "industry": "healthcare",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2025-02-13T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.21,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.6
+  }
+ },
+ {
+  "id": "cl-0147",
+  "name": "Orbit Legal",
+  "industry": "retail",
+  "country": "Australia",
+  "payment_verified": false,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2024-04-05T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.32,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.32
+  }
+ },
+ {
+  "id": "cl-0148",
+  "name": "Cedar Analytics",
+  "industry": "legal",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 2349.7,
+  "hires": 3,
+  "avg_rating_given": 4.5,
+  "member_since": "2025-10-22T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.3,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.64
+  }
+ },
+ {
+  "id": "cl-0149",
+  "name": "Nimbus Systems",
+  "industry": "saas",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2023-08-22T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.28,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.6
+  }
+ },
+ {
+  "id": "cl-0150",
+  "name": "Acme Retail",
+  "industry": "retail",
+  "country": "Singapore",
+  "payment_verified": false,
+  "total_spent": 1765.98,
+  "hires": 1,
+  "avg_rating_given": 4.7,
+  "member_since": "2021-01-15T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 0.96,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.75
+  }
+ },
+ {
+  "id": "cl-0151",
+  "name": "Nimbus Analytics",
+  "industry": "edtech",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 2315.12,
+  "hires": 1,
+  "avg_rating_given": 4.9,
+  "member_since": "2025-01-25T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.32,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.36
+  }
+ },
+ {
+  "id": "cl-0152",
+  "name": "Harbor Logistics",
+  "industry": "healthcare",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2024-07-19T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.25,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.75
+  }
+ },
+ {
+  "id": "cl-0153",
+  "name": "North Labs",
+  "industry": "fintech",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2022-02-27T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.06,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.87
+  }
+ },
+ {
+  "id": "cl-0154",
+  "name": "Pixel Systems",
+  "industry": "retail",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 3887.63,
+  "hires": 1,
+  "avg_rating_given": 4.6,
+  "member_since": "2024-04-05T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.26,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.67
+  }
+ },
+ {
+  "id": "cl-0155",
+  "name": "Cedar Analytics",
+  "industry": "healthcare",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2024-11-16T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 0.98,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.63
+  }
+ },
+ {
+  "id": "cl-0156",
+  "name": "Vertex Finance",
+  "industry": "legal",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 3927.73,
+  "hires": 1,
+  "avg_rating_given": 3.7,
+  "member_since": "2020-12-27T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.14,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.55
+  }
+ },
+ {
+  "id": "cl-0157",
+  "name": "Nimbus Analytics",
+  "industry": "fintech",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 1024.75,
+  "hires": 1,
+  "avg_rating_given": 4.7,
+  "member_since": "2023-11-21T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 0.92,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.33
+  }
+ },
+ {
+  "id": "cl-0158",
+  "name": "Harbor Retail",
+  "industry": "retail",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 11413.52,
+  "hires": 8,
+  "avg_rating_given": 3.8,
+  "member_since": "2023-11-28T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.04,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.68
+  }
+ },
+ {
+  "id": "cl-0159",
+  "name": "Pixel Labs",
+  "industry": "marketing",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 7979.57,
+  "hires": 15,
+  "avg_rating_given": 4.1,
+  "member_since": "2026-03-27T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.27,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.39
+  }
+ },
+ {
+  "id": "cl-0160",
+  "name": "Blue Labs",
+  "industry": "edtech",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 71755.13,
+  "hires": 40,
+  "avg_rating_given": 3.6,
+  "member_since": "2019-11-22T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.02,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.54
+  }
+ },
+ {
+  "id": "cl-0161",
+  "name": "Vertex Media",
+  "industry": "logistics",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2025-08-20T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.34,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.67
+  }
+ },
+ {
+  "id": "cl-0162",
+  "name": "Cedar Legal",
+  "industry": "marketing",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2021-06-02T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.33,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.78
+  }
+ },
+ {
+  "id": "cl-0163",
+  "name": "Pixel Analytics",
+  "industry": "legal",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2022-08-01T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.38,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.89
+  }
+ },
+ {
+  "id": "cl-0164",
+  "name": "Nimbus Studio",
+  "industry": "saas",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 3717.74,
+  "hires": 1,
+  "avg_rating_given": 4.4,
+  "member_since": "2022-06-28T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.39,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.31
+  }
+ },
+ {
+  "id": "cl-0165",
+  "name": "Harbor Legal",
+  "industry": "marketing",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 26303.26,
+  "hires": 8,
+  "avg_rating_given": 4.0,
+  "member_since": "2018-12-18T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.27,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.43
+  }
+ },
+ {
+  "id": "cl-0166",
+  "name": "Summit Finance",
+  "industry": "logistics",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 2355.87,
+  "hires": 1,
+  "avg_rating_given": 4.0,
+  "member_since": "2023-07-20T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.01,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.88
+  }
+ },
+ {
+  "id": "cl-0167",
+  "name": "Nimbus Health",
+  "industry": "legal",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 98711.51,
+  "hires": 40,
+  "avg_rating_given": 4.2,
+  "member_since": "2022-01-29T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.01,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.73
+  }
+ },
+ {
+  "id": "cl-0168",
+  "name": "Cedar Finance",
+  "industry": "retail",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 30169.82,
+  "hires": 8,
+  "avg_rating_given": 4.9,
+  "member_since": "2021-07-09T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.22,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.5
+  }
+ },
+ {
+  "id": "cl-0169",
+  "name": "Atlas Logistics",
+  "industry": "legal",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 19551.24,
+  "hires": 8,
+  "avg_rating_given": 4.5,
+  "member_since": "2019-05-11T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 0.96,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.89
+  }
+ },
+ {
+  "id": "cl-0170",
+  "name": "Summit Labs",
+  "industry": "edtech",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 4741.33,
+  "hires": 15,
+  "avg_rating_given": 4.8,
+  "member_since": "2019-03-18T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.18,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.72
+  }
+ },
+ {
+  "id": "cl-0171",
+  "name": "North Studio",
+  "industry": "marketing",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 1254.03,
+  "hires": 1,
+  "avg_rating_given": 4.8,
+  "member_since": "2020-02-10T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.18,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.65
+  }
+ },
+ {
+  "id": "cl-0172",
+  "name": "Pixel Analytics",
+  "industry": "marketing",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 16415.15,
+  "hires": 40,
+  "avg_rating_given": 3.9,
+  "member_since": "2019-02-26T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 0.92,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.63
+  }
+ },
+ {
+  "id": "cl-0173",
+  "name": "Pixel Labs",
+  "industry": "fintech",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 10190.14,
+  "hires": 15,
+  "avg_rating_given": 4.0,
+  "member_since": "2026-06-20T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 0.98,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.59
+  }
+ },
+ {
+  "id": "cl-0174",
+  "name": "Acme Finance",
+  "industry": "logistics",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 112234.69,
+  "hires": 40,
+  "avg_rating_given": 3.9,
+  "member_since": "2020-08-01T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.13,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.34
+  }
+ },
+ {
+  "id": "cl-0175",
+  "name": "North Systems",
+  "industry": "retail",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 152308.63,
+  "hires": 40,
+  "avg_rating_given": 4.1,
+  "member_since": "2024-09-23T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.07,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.84
+  }
+ },
+ {
+  "id": "cl-0176",
+  "name": "Pixel Labs",
+  "industry": "healthcare",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 3001.39,
+  "hires": 1,
+  "avg_rating_given": 3.9,
+  "member_since": "2025-05-09T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.29,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.46
+  }
+ },
+ {
+  "id": "cl-0177",
+  "name": "Cedar Health",
+  "industry": "marketing",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 6736.46,
+  "hires": 15,
+  "avg_rating_given": 3.9,
+  "member_since": "2019-03-27T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.18,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.85
+  }
+ },
+ {
+  "id": "cl-0178",
+  "name": "Summit Analytics",
+  "industry": "legal",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 40492.31,
+  "hires": 15,
+  "avg_rating_given": 3.7,
+  "member_since": "2020-05-30T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.15,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.31
+  }
+ },
+ {
+  "id": "cl-0179",
+  "name": "Harbor Legal",
+  "industry": "edtech",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2019-01-12T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 0.92,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.75
+  }
+ },
+ {
+  "id": "cl-0180",
+  "name": "Vertex Media",
+  "industry": "saas",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2023-10-20T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.34,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.33
+  }
+ },
+ {
+  "id": "cl-0181",
+  "name": "Vertex Analytics",
+  "industry": "retail",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 20467.46,
+  "hires": 8,
+  "avg_rating_given": 4.7,
+  "member_since": "2021-10-19T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.15,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.45
+  }
+ },
+ {
+  "id": "cl-0182",
+  "name": "Orbit Legal",
+  "industry": "fintech",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 5155.33,
+  "hires": 3,
+  "avg_rating_given": 4.5,
+  "member_since": "2018-11-16T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.17,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.87
+  }
+ },
+ {
+  "id": "cl-0183",
+  "name": "North Labs",
+  "industry": "saas",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 43433.53,
+  "hires": 40,
+  "avg_rating_given": 4.2,
+  "member_since": "2019-10-13T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 0.97,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.43
+  }
+ },
+ {
+  "id": "cl-0184",
+  "name": "Summit Labs",
+  "industry": "healthcare",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 7139.76,
+  "hires": 3,
+  "avg_rating_given": 4.3,
+  "member_since": "2022-06-23T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.26,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.33
+  }
+ },
+ {
+  "id": "cl-0185",
+  "name": "North Studio",
+  "industry": "edtech",
+  "country": "United Kingdom",
+  "payment_verified": false,
+  "total_spent": 4992.32,
+  "hires": 3,
+  "avg_rating_given": 4.7,
+  "member_since": "2026-01-08T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.08,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.33
+  }
+ },
+ {
+  "id": "cl-0186",
+  "name": "Nimbus Studio",
+  "industry": "healthcare",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2019-10-09T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 0.93,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.67
+  }
+ },
+ {
+  "id": "cl-0187",
+  "name": "Harbor Retail",
+  "industry": "saas",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 49636.72,
+  "hires": 40,
+  "avg_rating_given": 5.0,
+  "member_since": "2024-07-14T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.24,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.8
+  }
+ },
+ {
+  "id": "cl-0188",
+  "name": "Nimbus Media",
+  "industry": "fintech",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 5265.76,
+  "hires": 3,
+  "avg_rating_given": 4.1,
+  "member_since": "2024-12-26T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 0.98,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.61
+  }
+ },
+ {
+  "id": "cl-0189",
+  "name": "Pixel Finance",
+  "industry": "edtech",
+  "country": "Germany",
+  "payment_verified": false,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2018-10-25T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.38,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.66
+  }
+ },
+ {
+  "id": "cl-0190",
+  "name": "Nimbus Logistics",
+  "industry": "marketing",
+  "country": "UAE",
+  "payment_verified": false,
+  "total_spent": 12140.06,
+  "hires": 15,
+  "avg_rating_given": 4.9,
+  "member_since": "2021-06-24T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 0.97,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.84
+  }
+ },
+ {
+  "id": "cl-0191",
+  "name": "North Retail",
+  "industry": "healthcare",
+  "country": "Australia",
+  "payment_verified": false,
+  "total_spent": 31228.6,
+  "hires": 15,
+  "avg_rating_given": 4.2,
+  "member_since": "2019-04-20T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.19,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.77
+  }
+ },
+ {
+  "id": "cl-0192",
+  "name": "Cedar Media",
+  "industry": "retail",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 21709.46,
+  "hires": 15,
+  "avg_rating_given": 3.9,
+  "member_since": "2019-02-04T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 0.92,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.72
+  }
+ },
+ {
+  "id": "cl-0193",
+  "name": "Blue Finance",
+  "industry": "saas",
+  "country": "United Kingdom",
+  "payment_verified": false,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2025-03-09T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.37,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.85
+  }
+ },
+ {
+  "id": "cl-0194",
+  "name": "Nimbus Labs",
+  "industry": "fintech",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 33169.45,
+  "hires": 40,
+  "avg_rating_given": 4.7,
+  "member_since": "2021-10-19T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.2,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.73
+  }
+ },
+ {
+  "id": "cl-0195",
+  "name": "Atlas Studio",
+  "industry": "healthcare",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 7816.91,
+  "hires": 3,
+  "avg_rating_given": 3.9,
+  "member_since": "2023-12-10T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 0.98,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.4
+  }
+ },
+ {
+  "id": "cl-0196",
+  "name": "Bright Legal",
+  "industry": "retail",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 4650.96,
+  "hires": 3,
+  "avg_rating_given": 4.9,
+  "member_since": "2019-01-02T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.37,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.46
+  }
+ },
+ {
+  "id": "cl-0197",
+  "name": "Atlas Labs",
+  "industry": "edtech",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2023-06-06T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.12,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.71
+  }
+ },
+ {
+  "id": "cl-0198",
+  "name": "Atlas Logistics",
+  "industry": "fintech",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 16238.34,
+  "hires": 8,
+  "avg_rating_given": 4.1,
+  "member_since": "2024-04-03T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.21,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.63
+  }
+ },
+ {
+  "id": "cl-0199",
+  "name": "Harbor Logistics",
+  "industry": "healthcare",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 1094.19,
+  "hires": 1,
+  "avg_rating_given": 4.3,
+  "member_since": "2025-06-18T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.1,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.6
+  }
+ },
+ {
+  "id": "cl-0200",
+  "name": "Cedar Finance",
+  "industry": "marketing",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2020-10-12T00:00:00Z",
+  "typical_category": "llm_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.37,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.35
+  }
+ },
+ {
+  "id": "cl-0201",
+  "name": "Vertex Finance",
+  "industry": "retail",
+  "country": "Netherlands",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2022-12-31T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.23,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.46
+  }
+ },
+ {
+  "id": "cl-0202",
+  "name": "Summit Logistics",
+  "industry": "saas",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 36069.45,
+  "hires": 15,
+  "avg_rating_given": 4.6,
+  "member_since": "2020-10-03T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 0.95,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.62
+  }
+ },
+ {
+  "id": "cl-0203",
+  "name": "Bright Legal",
+  "industry": "fintech",
+  "country": "Australia",
+  "payment_verified": false,
+  "total_spent": 18680.79,
+  "hires": 15,
+  "avg_rating_given": 4.4,
+  "member_since": "2020-06-22T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 0.91,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.81
+  }
+ },
+ {
+  "id": "cl-0204",
+  "name": "Orbit Finance",
+  "industry": "marketing",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 31044.25,
+  "hires": 8,
+  "avg_rating_given": 3.9,
+  "member_since": "2026-02-11T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.0,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.63
+  }
+ },
+ {
+  "id": "cl-0205",
+  "name": "Harbor Media",
+  "industry": "healthcare",
+  "country": "Australia",
+  "payment_verified": true,
+  "total_spent": 30426.31,
+  "hires": 8,
+  "avg_rating_given": 3.9,
+  "member_since": "2020-11-17T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 0.97,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.81
+  }
+ },
+ {
+  "id": "cl-0206",
+  "name": "North Studio",
+  "industry": "saas",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 23610.84,
+  "hires": 15,
+  "avg_rating_given": 4.7,
+  "member_since": "2024-08-20T00:00:00Z",
+  "typical_category": "analytics_engineering",
+  "hidden": {
+   "budget_ceiling_mult": 1.31,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.43
+  }
+ },
+ {
+  "id": "cl-0207",
+  "name": "Bright Health",
+  "industry": "edtech",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 3608.85,
+  "hires": 8,
+  "avg_rating_given": 4.9,
+  "member_since": "2020-07-26T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.17,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.5
+  }
+ },
+ {
+  "id": "cl-0208",
+  "name": "Atlas Logistics",
+  "industry": "marketing",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 41855.16,
+  "hires": 15,
+  "avg_rating_given": 4.2,
+  "member_since": "2022-12-03T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.39,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.89
+  }
+ },
+ {
+  "id": "cl-0209",
+  "name": "North Logistics",
+  "industry": "retail",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2023-04-20T00:00:00Z",
+  "typical_category": "dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.08,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.84
+  }
+ },
+ {
+  "id": "cl-0210",
+  "name": "Harbor Logistics",
+  "industry": "logistics",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 7490.06,
+  "hires": 8,
+  "avg_rating_given": 4.9,
+  "member_since": "2020-09-20T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 0.92,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.83
+  }
+ },
+ {
+  "id": "cl-0211",
+  "name": "Nimbus Finance",
+  "industry": "fintech",
+  "country": "Singapore",
+  "payment_verified": true,
+  "total_spent": 8830.6,
+  "hires": 3,
+  "avg_rating_given": 5.0,
+  "member_since": "2023-10-25T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.13,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.62
+  }
+ },
+ {
+  "id": "cl-0212",
+  "name": "Atlas Media",
+  "industry": "logistics",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2022-12-02T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.02,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.63
+  }
+ },
+ {
+  "id": "cl-0213",
+  "name": "North Studio",
+  "industry": "edtech",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2026-03-19T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.35,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.54
+  }
+ },
+ {
+  "id": "cl-0214",
+  "name": "Nimbus Retail",
+  "industry": "saas",
+  "country": "Canada",
+  "payment_verified": true,
+  "total_spent": 11511.46,
+  "hires": 3,
+  "avg_rating_given": 3.6,
+  "member_since": "2022-01-26T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 0.95,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.34
+  }
+ },
+ {
+  "id": "cl-0215",
+  "name": "Pixel Labs",
+  "industry": "logistics",
+  "country": "United Kingdom",
+  "payment_verified": true,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2024-05-16T00:00:00Z",
+  "typical_category": "ecommerce",
+  "hidden": {
+   "budget_ceiling_mult": 1.1,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.8
+  }
+ },
+ {
+  "id": "cl-0216",
+  "name": "Blue Finance",
+  "industry": "saas",
+  "country": "Germany",
+  "payment_verified": true,
+  "total_spent": 9117.05,
+  "hires": 3,
+  "avg_rating_given": 3.9,
+  "member_since": "2019-11-09T00:00:00Z",
+  "typical_category": "data_pipelines",
+  "hidden": {
+   "budget_ceiling_mult": 1.17,
+   "dislikes_generic": false,
+   "wants_numbers": false,
+   "reply_propensity": 0.35
+  }
+ },
+ {
+  "id": "cl-0217",
+  "name": "Blue Analytics",
+  "industry": "saas",
+  "country": "UAE",
+  "payment_verified": true,
+  "total_spent": 106004.11,
+  "hires": 40,
+  "avg_rating_given": 4.3,
+  "member_since": "2021-05-25T00:00:00Z",
+  "typical_category": "ml_models",
+  "hidden": {
+   "budget_ceiling_mult": 1.3,
+   "dislikes_generic": true,
+   "wants_numbers": true,
+   "reply_propensity": 0.5
+  }
+ },
+ {
+  "id": "cl-0218",
+  "name": "Pixel Retail",
+  "industry": "edtech",
+  "country": "UAE",
+  "payment_verified": false,
+  "total_spent": 0.0,
+  "hires": 0,
+  "avg_rating_given": null,
+  "member_since": "2025-11-07T00:00:00Z",
+  "typical_category": "data_cleaning",
+  "hidden": {
+   "budget_ceiling_mult": 1.34,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.37
+  }
+ },
+ {
+  "id": "cl-0219",
+  "name": "Vertex Labs",
+  "industry": "saas",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 46206.87,
+  "hires": 40,
+  "avg_rating_given": 4.0,
+  "member_since": "2021-08-26T00:00:00Z",
+  "typical_category": "bi_dashboards",
+  "hidden": {
+   "budget_ceiling_mult": 1.39,
+   "dislikes_generic": false,
+   "wants_numbers": true,
+   "reply_propensity": 0.73
+  }
+ },
+ {
+  "id": "cl-0220",
+  "name": "Summit Logistics",
+  "industry": "legal",
+  "country": "United States",
+  "payment_verified": true,
+  "total_spent": 30489.92,
+  "hires": 8,
+  "avg_rating_given": 4.6,
+  "member_since": "2024-12-20T00:00:00Z",
+  "typical_category": "web_apps",
+  "hidden": {
+   "budget_ceiling_mult": 1.16,
+   "dislikes_generic": true,
+   "wants_numbers": false,
+   "reply_propensity": 0.83
+  }
+ }
+]

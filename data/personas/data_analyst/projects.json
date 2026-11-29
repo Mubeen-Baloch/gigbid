@@ -1,0 +1,290 @@
+[
+  {
+    "id": "proj-data_analyst-01",
+    "k": 1,
+    "title": "Marketing sales dashboard",
+    "summary": "Power BI dashboard tracking 500 transactions",
+    "stack": [
+      "Power BI",
+      "SQL",
+      "Excel",
+      "statistics"
+    ],
+    "industry": "marketing",
+    "metric": "cut costs by 32%",
+    "client": "Pixel Logistics",
+    "date": "2024-03-06T00:00:00Z",
+    "category": "data_cleaning",
+    "implied_extra": "Streamlit"
+  },
+  {
+    "id": "proj-data_analyst-02",
+    "k": 2,
+    "title": "Retail sales dashboard",
+    "summary": "Power BI dashboard tracking 1,200 transactions",
+    "stack": [
+      "Power BI",
+      "SQL",
+      "Excel",
+      "statistics"
+    ],
+    "industry": "retail",
+    "metric": "cut turnaround time by 18%",
+    "client": "Blue Media",
+    "date": "2025-08-28T00:00:00Z",
+    "category": "bi_dashboards",
+    "implied_extra": "A/B testing"
+  },
+  {
+    "id": "proj-data_analyst-03",
+    "k": 3,
+    "title": "Finance dbt warehouse model",
+    "summary": "dbt models over 500 rows in Snowflake",
+    "stack": [
+      "dbt",
+      "Snowflake",
+      "SQL",
+      "Fivetran"
+    ],
+    "industry": "finance",
+    "metric": "cut manual effort by 25%",
+    "client": "Pixel Analytics",
+    "date": "2023-12-01T00:00:00Z",
+    "category": "data_cleaning",
+    "implied_extra": "matplotlib"
+  },
+  {
+    "id": "proj-data_analyst-04",
+    "k": 4,
+    "title": "Healthcare dbt warehouse model",
+    "summary": "dbt models over 500 rows in Snowflake",
+    "stack": [
+      "dbt",
+      "Snowflake",
+      "SQL",
+      "Fivetran"
+    ],
+    "industry": "healthcare",
+    "metric": "cut costs by 18%",
+    "client": "Harbor Analytics",
+    "date": "2023-11-01T00:00:00Z",
+    "category": "analytics_engineering",
+    "implied_extra": "A/B testing"
+  },
+  {
+    "id": "proj-data_analyst-05",
+    "k": 5,
+    "title": "Marketing marketing attribution study",
+    "summary": "multi-touch attribution across 80,000 sessions",
+    "stack": [
+      "Google Analytics",
+      "BigQuery",
+      "Python",
+      "statistics"
+    ],
+    "industry": "marketing",
+    "metric": "cut error rate by 40%",
+    "client": "Nimbus Finance",
+    "date": "2024-02-11T00:00:00Z",
+    "category": "bi_dashboards",
+    "implied_extra": "Snowflake"
+  },
+  {
+    "id": "proj-data_analyst-06",
+    "k": 6,
+    "title": "Healthcare marketing attribution study",
+    "summary": "multi-touch attribution across 500 sessions",
+    "stack": [
+      "Google Analytics",
+      "BigQuery",
+      "Python",
+      "statistics"
+    ],
+    "industry": "healthcare",
+    "metric": "cut latency by 60%",
+    "client": "Harbor Systems",
+    "date": "2025-08-25T00:00:00Z",
+    "category": "bi_dashboards",
+    "implied_extra": "Streamlit"
+  },
+  {
+    "id": "proj-data_analyst-07",
+    "k": 7,
+    "title": "Finance cohort retention analysis",
+    "summary": "retention cohorts for 250,000 users",
+    "stack": [
+      "pandas",
+      "Jupyter",
+      "matplotlib",
+      "SQL"
+    ],
+    "industry": "finance",
+    "metric": "cut manual effort by 40%",
+    "client": "Cedar Systems",
+    "date": "2024-06-18T00:00:00Z",
+    "category": "analytics_engineering",
+    "implied_extra": "A/B testing"
+  },
+  {
+    "id": "proj-data_analyst-08",
+    "k": 8,
+    "title": "Edtech cohort retention analysis",
+    "summary": "retention cohorts for 5,000 users",
+    "stack": [
+      "pandas",
+      "Jupyter",
+      "matplotlib",
+      "SQL"
+    ],
+    "industry": "edtech",
+    "metric": "cut error rate by 40%",
+    "client": "Cedar Media",
+    "date": "2025-10-02T00:00:00Z",
+    "category": "data_cleaning",
+    "implied_extra": "Fivetran"
+  },
+  {
+    "id": "proj-data_analyst-09",
+    "k": 9,
+    "title": "Retail A/B test readout",
+    "summary": "experiment analysis on 20,000 visitors",
+    "stack": [
+      "A/B testing",
+      "statistics",
+      "Python",
+      "Looker"
+    ],
+    "industry": "retail",
+    "metric": "cut manual effort by 47%",
+    "client": "Vertex Studio",
+    "date": "2023-10-25T00:00:00Z",
+    "category": "analytics_engineering",
+    "implied_extra": "matplotlib"
+  },
+  {
+    "id": "proj-data_analyst-10",
+    "k": 10,
+    "title": "Marketing A/B test readout",
+    "summary": "experiment analysis on 250,000 visitors",
+    "stack": [
+      "A/B testing",
+      "statistics",
+      "Python",
+      "Looker"
+    ],
+    "industry": "marketing",
+    "metric": "cut turnaround time by 25%",
+    "client": "North Labs",
+    "date": "2026-02-20T00:00:00Z",
+    "category": "data_cleaning",
+    "implied_extra": "matplotlib"
+  },
+  {
+    "id": "proj-data_analyst-11",
+    "k": 11,
+    "title": "Telecom data cleaning pipeline",
+    "summary": "cleaned and deduplicated 80,000 records",
+    "stack": [
+      "pandas",
+      "Python",
+      "Airflow",
+      "PostgreSQL"
+    ],
+    "industry": "telecom",
+    "metric": "cut turnaround time by 60%",
+    "client": "Orbit Media",
+    "date": "2026-03-28T00:00:00Z",
+    "category": "bi_dashboards",
+    "implied_extra": "BigQuery"
+  },
+  {
+    "id": "proj-data_analyst-12",
+    "k": 12,
+    "title": "Finance data cleaning pipeline",
+    "summary": "cleaned and deduplicated 80,000 records",
+    "stack": [
+      "pandas",
+      "Python",
+      "Airflow",
+      "PostgreSQL"
+    ],
+    "industry": "finance",
+    "metric": "cut latency by 18%",
+    "client": "Cedar Health",
+    "date": "2025-06-21T00:00:00Z",
+    "category": "bi_dashboards",
+    "implied_extra": "Fivetran"
+  },
+  {
+    "id": "proj-data_analyst-13",
+    "k": 13,
+    "title": "Finance executive KPI pack",
+    "summary": "Tableau KPI pack for 80,000 regions",
+    "stack": [
+      "Tableau",
+      "SQL",
+      "Excel",
+      "Metabase"
+    ],
+    "industry": "finance",
+    "metric": "cut turnaround time by 32%",
+    "client": "Orbit Health",
+    "date": "2024-01-21T00:00:00Z",
+    "category": "bi_dashboards",
+    "implied_extra": "Airflow"
+  },
+  {
+    "id": "proj-data_analyst-14",
+    "k": 14,
+    "title": "Marketing executive KPI pack",
+    "summary": "Tableau KPI pack for 250,000 regions",
+    "stack": [
+      "Tableau",
+      "SQL",
+      "Excel",
+      "Metabase"
+    ],
+    "industry": "marketing",
+    "metric": "cut turnaround time by 60%",
+    "client": "Blue Media",
+    "date": "2023-12-02T00:00:00Z",
+    "category": "analytics_engineering",
+    "implied_extra": "A/B testing"
+  },
+  {
+    "id": "proj-data_analyst-15",
+    "k": 15,
+    "title": "Finance self-serve analytics app",
+    "summary": "Streamlit app used by 1,200 analysts",
+    "stack": [
+      "Streamlit",
+      "BigQuery",
+      "pandas",
+      "SQL"
+    ],
+    "industry": "finance",
+    "metric": "cut costs by 32%",
+    "client": "Summit Logistics",
+    "date": "2025-01-31T00:00:00Z",
+    "category": "data_cleaning",
+    "implied_extra": "Jupyter"
+  },
+  {
+    "id": "proj-data_analyst-16",
+    "k": 16,
+    "title": "Marketing self-serve analytics app",
+    "summary": "Streamlit app used by 20,000 analysts",
+    "stack": [
+      "Streamlit",
+      "BigQuery",
+      "pandas",
+      "SQL"
+    ],
+    "industry": "marketing",
+    "metric": "cut latency by 18%",
+    "client": "Blue Studio",
+    "date": "2024-03-02T00:00:00Z",
+    "category": "bi_dashboards",
+    "implied_extra": "BigQuery"
+  }
+]

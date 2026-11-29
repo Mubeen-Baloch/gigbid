@@ -1,0 +1,20 @@
+# GigSim platform policy versions. Select with GIGSIM_POLICY_VERSION.
+# v2 is the stand-in for the 2 November "platform policy update" change request.
+v1:
+  released: "2026-10-27"
+  connects:
+    base_from_job: true
+    high_competition_threshold: null
+    high_competition_multiplier: 1.0
+  proposal:
+    max_chars: 5000
+  notes: "Initial rules."
+v2:
+  released: "2026-11-02"
+  connects:
+    base_from_job: true
+    high_competition_threshold: 20      # jobs with 20+ proposals ...
+    high_competition_multiplier: 1.5    # ... cost 50% more Connects (rounded up)
+  proposal:
+    max_chars: 2500                     # longer cover letters are rejected with 422
+  notes: "High-competition surcharge and a shorter cover-letter limit."

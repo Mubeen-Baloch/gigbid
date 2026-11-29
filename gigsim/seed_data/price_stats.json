@@ -1,0 +1,92 @@
+{
+  "llm_apps": {
+    "hourly": [
+      52,
+      76
+    ],
+    "fixed": [
+      2126,
+      4982
+    ]
+  },
+  "ml_models": {
+    "hourly": [
+      46,
+      66
+    ],
+    "fixed": [
+      2118,
+      4512
+    ]
+  },
+  "data_pipelines": {
+    "hourly": [
+      36,
+      56
+    ],
+    "fixed": [
+      1450,
+      3414
+    ]
+  },
+  "web_apps": {
+    "hourly": [
+      34,
+      50
+    ],
+    "fixed": [
+      1914,
+      4106
+    ]
+  },
+  "ecommerce": {
+    "hourly": [
+      34,
+      48
+    ],
+    "fixed": [
+      1446,
+      3459
+    ]
+  },
+  "dashboards": {
+    "hourly": [
+      28,
+      42
+    ],
+    "fixed": [
+      1038,
+      2550
+    ]
+  },
+  "bi_dashboards": {
+    "hourly": [
+      26,
+      40
+    ],
+    "fixed": [
+      886,
+      2158
+    ]
+  },
+  "data_cleaning": {
+    "hourly": [
+      20,
+      30
+    ],
+    "fixed": [
+      433,
+      1116
+    ]
+  },
+  "analytics_engineering": {
+    "hourly": [
+      40,
+      58
+    ],
+    "fixed": [
+      1614,
+      4143
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+# legal-semantic-search-api
+
+Vector search over 20,000 product listings.
+
+## Run
+```
+make dev
+```
+
+## Dependencies
+```
+pgvector
+fastapi
+hugging-face
+docker
+pinecone
+```

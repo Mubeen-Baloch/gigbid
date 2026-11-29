@@ -1,0 +1,24 @@
+{
+  "persona": "fullstack_web",
+  "name": "Bilal Ahmed",
+  "title": "Full-Stack Web Developer",
+  "hourly_floor": 25,
+  "hourly_target": 45,
+  "skills": [
+    "React",
+    "TypeScript",
+    "Next.js",
+    "Node.js",
+    "PostgreSQL",
+    "Tailwind CSS",
+    "REST APIs",
+    "Express",
+    "Docker",
+    "AWS"
+  ],
+  "categories": [
+    "web_apps",
+    "ecommerce",
+    "dashboards"
+  ]
+}

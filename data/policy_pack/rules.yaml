@@ -1,0 +1,30 @@
+# Machine-readable policy pack enforced by the Compliance Guard.
+# Regex rules are checked deterministically; "llm_checks" are handed to the guard model.
+version: 1
+redact:
+  - id: email
+    pattern: '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}'
+    action: remove
+    reason: "Off-platform contact (email address)"
+  - id: phone
+    pattern: '(?<!\w)(?:\+?\d[\d\s().-]{7,}\d)(?!\w)'
+    action: remove
+    reason: "Off-platform contact (phone number)"
+  - id: handle
+    pattern: '(?i)\b(?:whats\s?app|telegram|skype|discord|signal|wechat)\b[^.]*'
+    action: remove
+    reason: "Off-platform contact (messaging app)"
+block:
+  - id: off_platform_payment
+    pattern: '(?i)\b(?:pay(?:ment)?\s+(?:me\s+)?(?:outside|off)[- ]?(?:the\s+)?platform|wire transfer|paypal me|crypto(?:currency)? payment)\b'
+    reason: "Requests payment outside the platform"
+rewrite:
+  - id: guarantee
+    pattern: '(?i)\b(?:guarantee[ds]?|100\s?%\s+(?:success|results|satisfaction)|risk[- ]free|money[- ]back)\b'
+    replacement: "aim for"
+    reason: "Guarantees are not allowed"
+llm_checks:
+  - "Claims experience, clients, years or results that the cited evidence does not support"
+  - "Agrees to unpaid test work"
+limits:
+  max_proposal_chars: 5000

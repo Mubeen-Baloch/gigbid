@@ -1,0 +1,24 @@
+{
+  "persona": "ai_ml_engineer",
+  "name": "Ayesha Khan",
+  "title": "AI/ML Engineer",
+  "hourly_floor": 35,
+  "hourly_target": 55,
+  "skills": [
+    "Python",
+    "PyTorch",
+    "LangChain",
+    "LangGraph",
+    "RAG",
+    "FastAPI",
+    "OpenAI API",
+    "Hugging Face",
+    "scikit-learn",
+    "Docker"
+  ],
+  "categories": [
+    "llm_apps",
+    "ml_models",
+    "data_pipelines"
+  ]
+}

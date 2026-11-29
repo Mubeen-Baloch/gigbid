@@ -1,0 +1,290 @@
+[
+  {
+    "id": "proj-fullstack_web-01",
+    "k": 1,
+    "title": "Hospitality booking platform",
+    "summary": "Next.js booking site handling 1,200 bookings a month",
+    "stack": [
+      "Next.js",
+      "PostgreSQL",
+      "Stripe",
+      "Prisma"
+    ],
+    "industry": "hospitality",
+    "metric": "cut error rate by 47%",
+    "client": "Cedar Labs",
+    "date": "2024-07-04T00:00:00Z",
+    "category": "ecommerce",
+    "implied_extra": "Socket.IO"
+  },
+  {
+    "id": "proj-fullstack_web-02",
+    "k": 2,
+    "title": "Nonprofit booking platform",
+    "summary": "Next.js booking site handling 1,200 bookings a month",
+    "stack": [
+      "Next.js",
+      "PostgreSQL",
+      "Stripe",
+      "Prisma"
+    ],
+    "industry": "nonprofit",
+    "metric": "cut turnaround time by 18%",
+    "client": "Nimbus Analytics",
+    "date": "2026-03-23T00:00:00Z",
+    "category": "web_apps",
+    "implied_extra": "GraphQL"
+  },
+  {
+    "id": "proj-fullstack_web-03",
+    "k": 3,
+    "title": "Fitness admin dashboard",
+    "summary": "React dashboard for 1,200 daily active staff",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "REST APIs"
+    ],
+    "industry": "fitness",
+    "metric": "cut error rate by 47%",
+    "client": "Atlas Analytics",
+    "date": "2024-08-08T00:00:00Z",
+    "category": "dashboards",
+    "implied_extra": "Supabase"
+  },
+  {
+    "id": "proj-fullstack_web-04",
+    "k": 4,
+    "title": "Saas admin dashboard",
+    "summary": "React dashboard for 500 daily active staff",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "REST APIs"
+    ],
+    "industry": "saas",
+    "metric": "cut error rate by 25%",
+    "client": "North Finance",
+    "date": "2026-05-06T00:00:00Z",
+    "category": "ecommerce",
+    "implied_extra": "Socket.IO"
+  },
+  {
+    "id": "proj-fullstack_web-05",
+    "k": 5,
+    "title": "Retail headless storefront",
+    "summary": "headless shop with 250,000 SKUs and Stripe checkout",
+    "stack": [
+      "Next.js",
+      "Stripe",
+      "Vercel",
+      "GraphQL"
+    ],
+    "industry": "retail",
+    "metric": "cut manual effort by 25%",
+    "client": "Blue Analytics",
+    "date": "2026-06-06T00:00:00Z",
+    "category": "ecommerce",
+    "implied_extra": "BullMQ"
+  },
+  {
+    "id": "proj-fullstack_web-06",
+    "k": 6,
+    "title": "Real Estate headless storefront",
+    "summary": "headless shop with 250,000 SKUs and Stripe checkout",
+    "stack": [
+      "Next.js",
+      "Stripe",
+      "Vercel",
+      "GraphQL"
+    ],
+    "industry": "real estate",
+    "metric": "cut latency by 40%",
+    "client": "Pixel Logistics",
+    "date": "2025-06-23T00:00:00Z",
+    "category": "dashboards",
+    "implied_extra": "GraphQL"
+  },
+  {
+    "id": "proj-fullstack_web-07",
+    "k": 7,
+    "title": "Saas realtime chat widget",
+    "summary": "Socket.IO chat serving 80,000 concurrent users",
+    "stack": [
+      "Node.js",
+      "Socket.IO",
+      "Redis",
+      "Express"
+    ],
+    "industry": "saas",
+    "metric": "cut turnaround time by 40%",
+    "client": "Summit Health",
+    "date": "2026-04-08T00:00:00Z",
+    "category": "web_apps",
+    "implied_extra": "Supabase"
+  },
+  {
+    "id": "proj-fullstack_web-08",
+    "k": 8,
+    "title": "Retail realtime chat widget",
+    "summary": "Socket.IO chat serving 250,000 concurrent users",
+    "stack": [
+      "Node.js",
+      "Socket.IO",
+      "Redis",
+      "Express"
+    ],
+    "industry": "retail",
+    "metric": "cut error rate by 32%",
+    "client": "Nimbus Health",
+    "date": "2026-02-06T00:00:00Z",
+    "category": "dashboards",
+    "implied_extra": "BullMQ"
+  },
+  {
+    "id": "proj-fullstack_web-09",
+    "k": 9,
+    "title": "Saas SaaS billing portal",
+    "summary": "subscription portal with 500 paying accounts",
+    "stack": [
+      "React",
+      "Stripe",
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "industry": "saas",
+    "metric": "cut latency by 40%",
+    "client": "Orbit Legal",
+    "date": "2025-10-24T00:00:00Z",
+    "category": "dashboards",
+    "implied_extra": "BullMQ"
+  },
+  {
+    "id": "proj-fullstack_web-10",
+    "k": 10,
+    "title": "Retail SaaS billing portal",
+    "summary": "subscription portal with 20,000 paying accounts",
+    "stack": [
+      "React",
+      "Stripe",
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "industry": "retail",
+    "metric": "cut error rate by 18%",
+    "client": "Cedar Retail",
+    "date": "2025-02-01T00:00:00Z",
+    "category": "web_apps",
+    "implied_extra": "Vercel"
+  },
+  {
+    "id": "proj-fullstack_web-11",
+    "k": 11,
+    "title": "Real Estate job queue backend",
+    "summary": "BullMQ workers processing 5,000 jobs per hour",
+    "stack": [
+      "Node.js",
+      "BullMQ",
+      "Redis",
+      "Docker"
+    ],
+    "industry": "real estate",
+    "metric": "cut costs by 47%",
+    "client": "Nimbus Studio",
+    "date": "2024-12-30T00:00:00Z",
+    "category": "dashboards",
+    "implied_extra": "GraphQL"
+  },
+  {
+    "id": "proj-fullstack_web-12",
+    "k": 12,
+    "title": "Fitness job queue backend",
+    "summary": "BullMQ workers processing 80,000 jobs per hour",
+    "stack": [
+      "Node.js",
+      "BullMQ",
+      "Redis",
+      "Docker"
+    ],
+    "industry": "fitness",
+    "metric": "cut costs by 60%",
+    "client": "Acme Health",
+    "date": "2026-02-08T00:00:00Z",
+    "category": "ecommerce",
+    "implied_extra": "Prisma"
+  },
+  {
+    "id": "proj-fullstack_web-13",
+    "k": 13,
+    "title": "Hospitality serverless API",
+    "summary": "AWS Lambda API with 5,000 requests per day",
+    "stack": [
+      "AWS",
+      "Node.js",
+      "REST APIs",
+      "Docker"
+    ],
+    "industry": "hospitality",
+    "metric": "cut turnaround time by 47%",
+    "client": "Harbor Health",
+    "date": "2024-01-25T00:00:00Z",
+    "category": "dashboards",
+    "implied_extra": "Redis"
+  },
+  {
+    "id": "proj-fullstack_web-14",
+    "k": 14,
+    "title": "Retail serverless API",
+    "summary": "AWS Lambda API with 500 requests per day",
+    "stack": [
+      "AWS",
+      "Node.js",
+      "REST APIs",
+      "Docker"
+    ],
+    "industry": "retail",
+    "metric": "cut error rate by 25%",
+    "client": "Vertex Media",
+    "date": "2025-08-28T00:00:00Z",
+    "category": "dashboards",
+    "implied_extra": "Socket.IO"
+  },
+  {
+    "id": "proj-fullstack_web-15",
+    "k": 15,
+    "title": "Nonprofit member app on Supabase",
+    "summary": "Supabase-backed app for 1,200 members",
+    "stack": [
+      "Supabase",
+      "React",
+      "TypeScript",
+      "Playwright"
+    ],
+    "industry": "nonprofit",
+    "metric": "cut error rate by 18%",
+    "client": "North Retail",
+    "date": "2024-03-14T00:00:00Z",
+    "category": "dashboards",
+    "implied_extra": "Prisma"
+  },
+  {
+    "id": "proj-fullstack_web-16",
+    "k": 16,
+    "title": "Hospitality member app on Supabase",
+    "summary": "Supabase-backed app for 500 members",
+    "stack": [
+      "Supabase",
+      "React",
+      "TypeScript",
+      "Playwright"
+    ],
+    "industry": "hospitality",
+    "metric": "cut turnaround time by 47%",
+    "client": "Vertex Analytics",
+    "date": "2023-12-06T00:00:00Z",
+    "category": "web_apps",
+    "implied_extra": "GraphQL"
+  }
+]

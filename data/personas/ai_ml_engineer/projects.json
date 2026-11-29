@@ -1,0 +1,290 @@
+[
+  {
+    "id": "proj-ai_ml_engineer-01",
+    "k": 1,
+    "title": "Edtech document Q&A assistant",
+    "summary": "RAG chatbot over 80,000 internal documents",
+    "stack": [
+      "RAG",
+      "LangChain",
+      "Qdrant",
+      "FastAPI"
+    ],
+    "industry": "edtech",
+    "metric": "cut latency by 60%",
+    "client": "Orbit Labs",
+    "date": "2024-09-02T00:00:00Z",
+    "category": "ml_models",
+    "implied_extra": "Celery"
+  },
+  {
+    "id": "proj-ai_ml_engineer-02",
+    "k": 2,
+    "title": "Fintech document Q&A assistant",
+    "summary": "RAG chatbot over 20,000 internal documents",
+    "stack": [
+      "RAG",
+      "LangChain",
+      "Qdrant",
+      "FastAPI"
+    ],
+    "industry": "fintech",
+    "metric": "cut costs by 60%",
+    "client": "Blue Legal",
+    "date": "2026-03-04T00:00:00Z",
+    "category": "ml_models",
+    "implied_extra": "pgvector"
+  },
+  {
+    "id": "proj-ai_ml_engineer-03",
+    "k": 3,
+    "title": "Legal support ticket classifier",
+    "summary": "fine-tuned classifier routing 20,000 tickets per day",
+    "stack": [
+      "PyTorch",
+      "Hugging Face",
+      "FastAPI",
+      "Docker"
+    ],
+    "industry": "legal",
+    "metric": "cut error rate by 25%",
+    "client": "Atlas Logistics",
+    "date": "2025-11-06T00:00:00Z",
+    "category": "data_pipelines",
+    "implied_extra": "Pinecone"
+  },
+  {
+    "id": "proj-ai_ml_engineer-04",
+    "k": 4,
+    "title": "Logistics support ticket classifier",
+    "summary": "fine-tuned classifier routing 80,000 tickets per day",
+    "stack": [
+      "PyTorch",
+      "Hugging Face",
+      "FastAPI",
+      "Docker"
+    ],
+    "industry": "logistics",
+    "metric": "cut manual effort by 47%",
+    "client": "Vertex Finance",
+    "date": "2025-07-26T00:00:00Z",
+    "category": "llm_apps",
+    "implied_extra": "Redis"
+  },
+  {
+    "id": "proj-ai_ml_engineer-05",
+    "k": 5,
+    "title": "Legal churn prediction model",
+    "summary": "gradient-boosted churn model on 1,200 customers",
+    "stack": [
+      "scikit-learn",
+      "Python",
+      "MLflow",
+      "Airflow"
+    ],
+    "industry": "legal",
+    "metric": "cut latency by 40%",
+    "client": "Acme Media",
+    "date": "2026-02-13T00:00:00Z",
+    "category": "ml_models",
+    "implied_extra": "Kubernetes"
+  },
+  {
+    "id": "proj-ai_ml_engineer-06",
+    "k": 6,
+    "title": "Healthcare churn prediction model",
+    "summary": "gradient-boosted churn model on 80,000 customers",
+    "stack": [
+      "scikit-learn",
+      "Python",
+      "MLflow",
+      "Airflow"
+    ],
+    "industry": "healthcare",
+    "metric": "cut turnaround time by 32%",
+    "client": "Orbit Health",
+    "date": "2026-07-11T00:00:00Z",
+    "category": "ml_models",
+    "implied_extra": "spaCy"
+  },
+  {
+    "id": "proj-ai_ml_engineer-07",
+    "k": 7,
+    "title": "Logistics multi-agent research assistant",
+    "summary": "LangGraph agents summarising 5,000 sources a week",
+    "stack": [
+      "LangGraph",
+      "OpenAI API",
+      "Redis",
+      "Celery"
+    ],
+    "industry": "logistics",
+    "metric": "cut turnaround time by 40%",
+    "client": "Harbor Analytics",
+    "date": "2026-01-12T00:00:00Z",
+    "category": "llm_apps",
+    "implied_extra": "Redis"
+  },
+  {
+    "id": "proj-ai_ml_engineer-08",
+    "k": 8,
+    "title": "Edtech multi-agent research assistant",
+    "summary": "LangGraph agents summarising 80,000 sources a week",
+    "stack": [
+      "LangGraph",
+      "OpenAI API",
+      "Redis",
+      "Celery"
+    ],
+    "industry": "edtech",
+    "metric": "cut costs by 18%",
+    "client": "Acme Labs",
+    "date": "2024-06-06T00:00:00Z",
+    "category": "llm_apps",
+    "implied_extra": "Redis"
+  },
+  {
+    "id": "proj-ai_ml_engineer-09",
+    "k": 9,
+    "title": "Legal semantic search API",
+    "summary": "vector search over 20,000 product listings",
+    "stack": [
+      "pgvector",
+      "FastAPI",
+      "Hugging Face",
+      "Docker"
+    ],
+    "industry": "legal",
+    "metric": "cut latency by 60%",
+    "client": "Blue Health",
+    "date": "2024-07-04T00:00:00Z",
+    "category": "data_pipelines",
+    "implied_extra": "Pinecone"
+  },
+  {
+    "id": "proj-ai_ml_engineer-10",
+    "k": 10,
+    "title": "E-Commerce semantic search API",
+    "summary": "vector search over 250,000 product listings",
+    "stack": [
+      "pgvector",
+      "FastAPI",
+      "Hugging Face",
+      "Docker"
+    ],
+    "industry": "e-commerce",
+    "metric": "cut costs by 60%",
+    "client": "Blue Labs",
+    "date": "2024-07-14T00:00:00Z",
+    "category": "ml_models",
+    "implied_extra": "ONNX"
+  },
+  {
+    "id": "proj-ai_ml_engineer-11",
+    "k": 11,
+    "title": "Logistics contract clause extractor",
+    "summary": "NER pipeline extracting clauses from 80,000 contracts",
+    "stack": [
+      "spaCy",
+      "Python",
+      "Pinecone",
+      "FastAPI"
+    ],
+    "industry": "logistics",
+    "metric": "cut manual effort by 47%",
+    "client": "Blue Studio",
+    "date": "2024-06-01T00:00:00Z",
+    "category": "ml_models",
+    "implied_extra": "MLflow"
+  },
+  {
+    "id": "proj-ai_ml_engineer-12",
+    "k": 12,
+    "title": "E-Commerce contract clause extractor",
+    "summary": "NER pipeline extracting clauses from 80,000 contracts",
+    "stack": [
+      "spaCy",
+      "Python",
+      "Pinecone",
+      "FastAPI"
+    ],
+    "industry": "e-commerce",
+    "metric": "cut turnaround time by 47%",
+    "client": "Bright Studio",
+    "date": "2025-06-30T00:00:00Z",
+    "category": "llm_apps",
+    "implied_extra": "Pinecone"
+  },
+  {
+    "id": "proj-ai_ml_engineer-13",
+    "k": 13,
+    "title": "Legal demand forecasting service",
+    "summary": "forecasting 500 SKUs with nightly retraining",
+    "stack": [
+      "scikit-learn",
+      "Airflow",
+      "Docker",
+      "Kubernetes"
+    ],
+    "industry": "legal",
+    "metric": "cut costs by 32%",
+    "client": "Orbit Legal",
+    "date": "2023-11-11T00:00:00Z",
+    "category": "ml_models",
+    "implied_extra": "Pinecone"
+  },
+  {
+    "id": "proj-ai_ml_engineer-14",
+    "k": 14,
+    "title": "Fintech demand forecasting service",
+    "summary": "forecasting 20,000 SKUs with nightly retraining",
+    "stack": [
+      "scikit-learn",
+      "Airflow",
+      "Docker",
+      "Kubernetes"
+    ],
+    "industry": "fintech",
+    "metric": "cut latency by 32%",
+    "client": "Summit Studio",
+    "date": "2026-01-23T00:00:00Z",
+    "category": "ml_models",
+    "implied_extra": "Airflow"
+  },
+  {
+    "id": "proj-ai_ml_engineer-15",
+    "k": 15,
+    "title": "Healthcare on-device image model",
+    "summary": "quantised vision model serving 500 inferences a day",
+    "stack": [
+      "PyTorch",
+      "ONNX",
+      "Docker",
+      "Python"
+    ],
+    "industry": "healthcare",
+    "metric": "cut error rate by 18%",
+    "client": "Blue Logistics",
+    "date": "2025-05-23T00:00:00Z",
+    "category": "llm_apps",
+    "implied_extra": "Pinecone"
+  },
+  {
+    "id": "proj-ai_ml_engineer-16",
+    "k": 16,
+    "title": "Logistics on-device image model",
+    "summary": "quantised vision model serving 80,000 inferences a day",
+    "stack": [
+      "PyTorch",
+      "ONNX",
+      "Docker",
+      "Python"
+    ],
+    "industry": "logistics",
+    "metric": "cut manual effort by 32%",
+    "client": "North Logistics",
+    "date": "2026-03-28T00:00:00Z",
+    "category": "llm_apps",
+    "implied_extra": "MLflow"
+  }
+]

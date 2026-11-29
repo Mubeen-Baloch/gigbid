@@ -1,0 +1,178 @@
+# GigBid runtime configuration. Every model, budget, threshold and platform rule lives here,
+# never in code. Select a profile with GIGBID_PROFILE (open | paid | fake).
+
+profile: ${GIGBID_PROFILE:-open}
+
+providers:
+  groq:        {base_url: "https://api.groq.com/openai/v1", api_key_env: GROQ_API_KEY}
+  openrouter:  {base_url: "https://openrouter.ai/api/v1",   api_key_env: OPENROUTER_API_KEY}
+  ollama:      {base_url: "${OLLAMA_URL:-http://ollama:11434}/v1", api_key_env: null}
+  openai:      {base_url: "https://api.openai.com/v1",      api_key_env: OPENAI_API_KEY}
+
+# Price per million tokens (input, output) used for cost accounting. Local models cost 0.
+prices:
+  "groq:openai/gpt-oss-20b":   [0.10, 0.50]
+  "groq:openai/gpt-oss-120b":  [0.15, 0.75]
+  "groq:qwen/qwen3-32b":       [0.29, 0.59]
+  "ollama:qwen3:4b":           [0, 0]
+  "ollama:qwen3:8b":           [0, 0]
+  "openai:gpt-5-mini":         [0.25, 2.00]
+
+profiles:
+  # Required: open-weight models only. Deployed link runs on this profile via Groq.
+  open:
+    default: {model: "groq:openai/gpt-oss-20b", temperature: 0.2}
+    fallback: {model: "ollama:qwen3:4b"}            # used when a cheap node's primary fails
+    nodes:
+      scout:      {model: "groq:openai/gpt-oss-20b"}
+      analyst:    {model: "groq:openai/gpt-oss-20b"}
+      risk:       {model: "groq:openai/gpt-oss-20b"}
+      matcher:    {model: "groq:openai/gpt-oss-20b"}
+      pricing:    {model: "groq:openai/gpt-oss-20b"}
+      writer:     {model: "groq:openai/gpt-oss-120b", temperature: 0.5}
+      verifier:   {model: "groq:openai/gpt-oss-20b", temperature: 0}
+      critic:     {model: "groq:openai/gpt-oss-120b", temperature: 0}
+      compliance: {model: "groq:openai/gpt-oss-20b", temperature: 0}
+      liaison:    {model: "groq:openai/gpt-oss-120b", temperature: 0.4}
+      intent:     {model: "groq:openai/gpt-oss-20b", temperature: 0}
+      judge:      {model: "groq:openai/gpt-oss-120b", temperature: 0}
+  # Fully local (Ollama in docker compose); slow on CPU but zero cost.
+  local:
+    default: {model: "ollama:qwen3:8b", temperature: 0.2}
+    fallback: {model: "ollama:qwen3:4b"}
+    nodes:
+      risk: {model: "ollama:qwen3:4b"}
+      intent: {model: "ollama:qwen3:4b"}
+      scout: {model: "ollama:qwen3:4b"}
+  # Optional: paid API, only where it beats `open` enough to justify the cost.
+  paid:
+    default: {model: "groq:openai/gpt-oss-20b", temperature: 0.2}
+    fallback: {model: "groq:openai/gpt-oss-20b"}
+    nodes:
+      writer: {model: "openai:gpt-5-mini", temperature: 0.5}
+      critic: {model: "openai:gpt-5-mini", temperature: 0}
+  # Deterministic rule-based stand-in for every node. Used by tests, CI and offline dev.
+  fake:
+    default: {model: "fake:rules"}
+    fallback: {model: "fake:rules"}
+    nodes: {}
+
+embeddings:
+  backend: ${GIGBID_EMBED_BACKEND:-hash}   # hash (offline) | ollama | sentence-transformers
+  model: "nomic-embed-text"                # ollama: nomic-embed-text; s-t: BAAI/bge-m3
+  dim: 384
+reranker:
+  backend: ${GIGBID_RERANK_BACKEND:-lexical}  # lexical (offline) | cross-encoder
+  model: "BAAI/bge-reranker-v2-m3"
+
+vector_store:
+  url: ${QDRANT_URL:-:memory:}
+  collection: portfolio
+
+rag:
+  # The shipped retrieval pipeline. Chosen by evals (see evals/results/rag_variants.json).
+  variant: ${GIGBID_RAG_VARIANT:-best}
+  pipelines:
+    v0: [naive]
+    v1: [decompose, dense]
+    v2: [hybrid]
+    v3: [hybrid, rerank]
+    v4: [hybrid, outcome_boost]
+    v5: [multivector]
+    v6: [contextual, hybrid]
+    v7: [hyde, hybrid]
+    v8: [decompose, hybrid, rerank, corrective]
+    best: [decompose, hybrid, rerank, outcome_boost]
+  k: 8
+  rrf_k: 60
+  outcome_boost: {won: 0.15, replied: 0.07, ignored: -0.05}
+  corrective: {min_score: 0.25, max_requery: 1}
+
+verification:
+  supported_threshold: 0.55
+  partial_threshold: 0.30
+
+decision:
+  bid_min_fit: 0.55
+  watch_min_fit: 0.40
+  max_risk_to_bid: 0.5
+  skip_if_scam: true
+
+pricing:
+  connects_usd: 0.15                 # what one Connect costs the freelancer
+  min_expected_value_ratio: 3.0      # expected value must be >= 3x the Connects cost
+  base_reply_rate: 0.12
+
+budgets:
+  max_steps_per_thread: 40
+  max_tokens_per_thread: 60000
+  critic_max_loops: 2
+  declared:                           # declared targets reported against (E5)
+    p95_latency_s_per_job: 20
+    p95_latency_s_per_proposal: 60
+    usd_per_job: 0.002
+    usd_per_proposal: 0.01
+
+memory:
+  style:
+    window: 5            # look at the last N edits ...
+    min_support: 3       # ... a pattern must appear in at least this many to be promoted
+    max_rules: 20
+  outcome:
+    min_samples: 5       # a category's stats are promoted only after this many outcomes
+    min_rate_delta: 0.0
+
+autonomy:
+  default_level: suggest   # suggest | auto_skip  (never auto_send)
+
+policy:
+  pack: data/policy_pack/rules.yaml
+  # Platform-rule overrides absorbed from GigSim policy updates (change request).
+  platform:
+    high_competition_threshold: null
+    high_competition_multiplier: 1.0
+    max_proposal_chars: 5000
+
+scheduler:
+  gigsim_interval_minutes: 30
+  upwork_interval_minutes: 240        # conservative; see docs/RUNBOOK.md
+  max_jobs_per_run: 25
+
+marketplace:
+  mode: ${MARKETPLACE_MODE:-gigsim}   # gigsim | upwork
+  gigsim_url: ${GIGSIM_URL:-http://localhost:8100}
+  upwork_mcp_url: "https://mcp.upwork.com/mcp"
+  rate_limit_per_min: 60              # stays under GigSim's 120/min
+  # Mapping from our port's operations to Upwork MCP tool names (live mode).
+  upwork_tools:
+    search_jobs: find_jobs
+    get_job: find_jobs
+    list_messages: get_messages
+    send_message: send_message
+    create_proposal_draft: manage_proposals
+    submit_proposal: manage_proposals
+    get_connects_balance: get_freelancer_dashboard
+    list_proposals: list_freelancer_proposals
+
+mcp:
+  timeout_s: 15
+  retries: 2
+  backoff_s: 0.5
+  servers:
+    portfolio:   {url: "${PORTFOLIO_MCP_URL:-http://localhost:8201/mcp}"}
+    marketplace: {url: "${MARKETPLACE_MCP_URL:-http://localhost:8202/mcp}"}
+    workspace:   {url: "${WORKSPACE_MCP_URL:-http://localhost:8203/mcp}"}
+    github:      {url: "https://api.githubcopilot.com/mcp/", token_env: GITHUB_MCP_TOKEN, optional: true}
+  # Each agent sees only these tools (A6).
+  allowlists:
+    scout:      [search_jobs, get_job]
+    analyst:    []
+    risk:       [get_client_history]
+    matcher:    [search_evidence, get_case_study, list_skills]
+    pricing:    [get_market_stats, get_connects_balance, get_client_history]
+    writer:     [search_evidence, get_case_study]
+    critic:     [search_evidence]
+    verifier:   [search_evidence]
+    compliance: []
+    liaison:    [list_threads, list_messages, free_slots, create_interview_hold, create_email_draft]
+    submitter:  [create_proposal_draft, submit_proposal, send_message, get_policy]
