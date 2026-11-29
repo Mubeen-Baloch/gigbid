@@ -1,7 +1,7 @@
 # GigBid runtime configuration. Every model, budget, threshold and platform rule lives here,
 # never in code. Select a profile with GIGBID_PROFILE (open | paid | fake).
 
-profile: ${GIGBID_PROFILE:-open}
+profile: "${GIGBID_PROFILE:-open}"
 
 providers:
   groq:        {base_url: "https://api.groq.com/openai/v1", api_key_env: GROQ_API_KEY}
@@ -58,20 +58,20 @@ profiles:
     nodes: {}
 
 embeddings:
-  backend: ${GIGBID_EMBED_BACKEND:-hash}   # hash (offline) | ollama | sentence-transformers
+  backend: "${GIGBID_EMBED_BACKEND:-hash}"   # hash (offline) | ollama | sentence-transformers
   model: "nomic-embed-text"                # ollama: nomic-embed-text; s-t: BAAI/bge-m3
   dim: 384
 reranker:
-  backend: ${GIGBID_RERANK_BACKEND:-lexical}  # lexical (offline) | cross-encoder
+  backend: "${GIGBID_RERANK_BACKEND:-lexical}"  # lexical (offline) | cross-encoder
   model: "BAAI/bge-reranker-v2-m3"
 
 vector_store:
-  url: ${QDRANT_URL:-:memory:}
+  url: "${QDRANT_URL:-:memory:}"
   collection: portfolio
 
 rag:
-  # The shipped retrieval pipeline. Chosen by evals (see evals/results/rag_variants.json).
-  variant: ${GIGBID_RAG_VARIANT:-best}
+  # The shipped retrieval pipeline. "auto" = best nDCG@10 in evals/results/rag_variants.json (R6).
+  variant: "${GIGBID_RAG_VARIANT:-auto}"
   pipelines:
     v0: [naive]
     v1: [decompose, dense]
@@ -139,8 +139,8 @@ scheduler:
   max_jobs_per_run: 25
 
 marketplace:
-  mode: ${MARKETPLACE_MODE:-gigsim}   # gigsim | upwork
-  gigsim_url: ${GIGSIM_URL:-http://localhost:8100}
+  mode: "${MARKETPLACE_MODE:-gigsim}"   # gigsim | upwork
+  gigsim_url: "${GIGSIM_URL:-http://localhost:8100}"
   upwork_mcp_url: "https://mcp.upwork.com/mcp"
   rate_limit_per_min: 60              # stays under GigSim's 120/min
   # Mapping from our port's operations to Upwork MCP tool names (live mode).
