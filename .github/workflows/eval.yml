@@ -7,7 +7,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
-      - run: uv venv .venv --python 3.12 && uv export --frozen --no-hashes -o req.txt && uv pip install -r req.txt --python .venv/bin/python
+      - run: uv venv .venv --python 3.12 && uv export --frozen --no-hashes --extra dev -o req.txt && uv pip install -r req.txt --python .venv/bin/python
       - name: 30-job smoke eval (retrieval on 30 jobs per persona, decisions on 10 per persona)
         run: make smoke PY=.venv/bin/python
       - uses: actions/upload-artifact@v4

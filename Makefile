@@ -4,7 +4,7 @@ export PYTHONPATH := .
 
 .PHONY: install dev test e2e eval smoke seed demo lint openapi graphs compose check
 install:            ## Python + web dependencies
-	uv venv -q .venv && uv export --frozen --no-hashes -o /tmp/req.txt && uv pip install -q -r /tmp/req.txt && cd apps/web && npm ci
+	uv venv -q .venv && uv export --frozen --no-hashes --extra dev -o /tmp/req.txt && uv pip install -q -r /tmp/req.txt && cd apps/web && npm ci
 
 seed:               ## regenerate the synthetic GigSim data, personas and dev sets
 	$(PY) -m gigsim.seed.generate
